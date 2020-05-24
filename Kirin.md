@@ -3,6 +3,12 @@
 | ![Rin Satsuki](https://cdn.discordapp.com/attachments/701832459917983747/712093306829668433/RinSatsuki.png) |
 | --- |
 
+| Name | Value |
+| --- | --- |
+| Health | 850 |
+| Defense | 20 |
+| KB Resist | 50% |
+
 The Kirin is a hardmode [Town NPC](https://terraria.gamepedia.com/NPCs) that will spawn once the following criteria have been met:
 * There is an empty house.
 * It is day time.
