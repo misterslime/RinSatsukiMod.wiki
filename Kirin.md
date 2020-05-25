@@ -5,7 +5,7 @@
 
 | Name | Value |
 | --- | --- |
-| Health | 850 |
+| Health | 750 |
 | Defense | 20 |
 | KB Resist | 50% |
 
@@ -16,7 +16,9 @@ The Kirin is a hardmode [Town NPC](https://terraria.gamepedia.com/NPCs) that wil
 
 The Kirin will heal the player's health and cure them of any active debuffs (there are exceptions, she cannot remove Potion Sickness, Water Candle, and Creative Shock, nor does she charge extra for them), for a price. She charges Copper equal to 65% of the health restored, plus an additional 6 ![silver](https://cdn.discordapp.com/attachments/701832459917983747/712078182341148753/Silver_Coin.png) 50 ![copper](https://cdn.discordapp.com/attachments/701832459917983747/712101900723421255/Copper_Coin.png) for every active debuff on the player. She sells items that increase life regeneration or heal the player. Her only possible name is "Rin Satsuki".
 
-When enemies are nearby, the Kirin will summon a Healing Spark, which will periodically grant the [Kirin's Blessing](Kirins-Blessing) buff to players in the vicinity. The buff grants +6 defense and increased health regeneration. If a nearby player doesn't have full heal the Healing Spark will 'activate' and spawn healing orbs that fly to the player. The healing orbs will heal the player by a random value between 1 and 6. This will continue until the player is fully healed.
+When enemies are nearby, the Kirin will summon a Healing Spark, which will periodically grant the [Kirin's Blessing](Kirins-Blessing) buff to players and town NPCs in the vicinity. The buff grants +6 defense and increased health regeneration. If a nearby player or town NPC doesn't have full heal the Healing Spark will 'activate' and spawn healing orbs that fly to the player/NPC. The healing orbs will heal the player/NPC by a random value between 1 and 6. This will continue until the player/NPC is fully healed.
+
+If 5 seconds have elapsed since the Kirin last took damage and her Healing Spark isn't summoned she will periodically heal 15 health every 2.5 seconds.
 
 Yellow petals trail from her feet while she's moving.
 
@@ -25,19 +27,30 @@ Yellow petals trail from her feet while she's moving.
 ___
 
 ##### Dialog
-She currently only has 4 dialog options:
+She currently has 11 dialog options:
 
 **Anytime:**
+* "What's your favorite color? My favorite colors are white and red. And maybe yellow too."
+* "I have no idea how I got here, but this place is amazing!"
+* "This is a strange world you live in."
+* "Are we on an island?"
 * "How did I get here?"
+
+**When it is day time:**
+* "... It's peaceful here."
 
 **When player clicks Heal:**
 * "Here you go!"
 
 **When player clicks Heal at full health:**
 * "...But you are already fully healed!"
+* "I can't fix what isn't already broken..."
 
 **When player clicks Heal without enough coins:**
 * "You can't afford that... Sorry!"
+
+**If the Party Girl is present:**
+* "Could you tell [name of Party Girl] to stop covering my house in glitter?"
 
 ___
 
@@ -68,7 +81,7 @@ ___
 | ![item](https://cdn.discordapp.com/attachments/701832459917983747/712113437278208080/Gender_Change_Potion.png) Gender Change Potion | 10 ![gold](https://cdn.discordapp.com/attachments/701832459917983747/712070783257804820/Gold_Coin.png) | Always available. |
 | ![item](https://cdn.discordapp.com/attachments/701832459917983747/712116506955350127/Lifeforce_Potion.png) Lifeforce Potion | 2 ![gold](https://cdn.discordapp.com/attachments/701832459917983747/712070783257804820/Gold_Coin.png) 50 ![ssdl](https://cdn.discordapp.com/attachments/701832459917983747/712078182341148753/Silver_Coin.png) | When [Golem](https://terraria.gamepedia.com/Golem) has been defeated. |
 | ![item](https://cdn.discordapp.com/attachments/701832459917983747/712116505617104906/Life_Fruit.png) Life Fruit | 20 ![gold](https://cdn.discordapp.com/attachments/701832459917983747/712070783257804820/Gold_Coin.png) | When [Golem](https://terraria.gamepedia.com/Golem) has been defeated. |
-| ![item](https://cdn.discordapp.com/attachments/701832459917983747/712079121651597322/GildedHeartsPotion.png) Gilded Hearts Potion | 4 ![gold](https://cdn.discordapp.com/attachments/701832459917983747/712070783257804820/Gold_Coin.png) | When [Plantera](https://terraria.gamepedia.com/Plantera) has been defeated. |
+| ![item](https://cdn.discordapp.com/attachments/701832459917983747/712079121651597322/GildedHeartsPotion.png) Gilded Hearts Potion | 3 ![gold](https://cdn.discordapp.com/attachments/701832459917983747/712070783257804820/Gold_Coin.png) 50 ![ssdl](https://cdn.discordapp.com/attachments/701832459917983747/712078182341148753/Silver_Coin.png) | When [Plantera](https://terraria.gamepedia.com/Plantera) has been defeated. |
 | ![item](https://cdn.discordapp.com/attachments/701832459917983747/712112178643075152/Band_of_Regeneration.png) Band of Regeneration | 5 ![gold](https://cdn.discordapp.com/attachments/701832459917983747/712070783257804820/Gold_Coin.png) | Always available. |
 | ![Ribbon](https://cdn.discordapp.com/attachments/701832459917983747/712069861769216120/RinSatsuki_Head.png) Rin Satsuki's Ribbon | 2 ![Gold](https://cdn.discordapp.com/attachments/701832459917983747/712070783257804820/Gold_Coin.png) | Vanity set sold by Clothier option is off. |
 | ![Dress](https://cdn.discordapp.com/attachments/701832459917983747/712069836204671086/RinSatsuki_Body.png) Rin Satsuki's Dress | 5 ![Gold](https://cdn.discordapp.com/attachments/701832459917983747/712070783257804820/Gold_Coin.png) | Vanity set sold by Clothier option is off. |
@@ -76,5 +89,12 @@ ___
 ___
 
 ##### History
+
+v1.0.1:
+- Max health decreased from 850 to 750.
+- Price of Gilded Hearts Potion decreased from 4 ![gold](https://cdn.discordapp.com/attachments/701832459917983747/712070783257804820/Gold_Coin.png) to 3 ![gold](https://cdn.discordapp.com/attachments/701832459917983747/712070783257804820/Gold_Coin.png) 50 ![silver](https://cdn.discordapp.com/attachments/701832459917983747/712078182341148753/Silver_Coin.png).
+- The Kirin will now heal herself.
+- Kirin's spark now blesses and heals town NPCs.
+- 7 new Kirin dialogue quotes.
 
 v1.0: Introduced.
