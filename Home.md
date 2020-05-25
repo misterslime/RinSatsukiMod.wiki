@@ -15,3 +15,25 @@ The Rin Satsuki mod is a small mod that adds content inspired by the scrapped [E
 ## Buffs
 - [Kirin's Blessing](Kirins-Blessing)
 - [Gilded Hearts](Gilded-Hearts)
+
+___
+###### Patch Notes
+
+```
+v1.0.1:
+- The Kirin's max health was decreased from 850 to 750.
+- Price of the Gilded Hearts Potion was decreased from 4 gold to 3 gold 50 silver.
+- The Kirin will now heal herself.
+  - She will only heal herself if her spark is not active and 5 seconds have elapsed since she took damage.
+  - Heals by 15 health every 2.5 seconds.
+- Kirin's spark now blesses and heals town NPCs.
+- 7 new Kirin dialogue quotes.
+
+v1.0.0.1: 
+- Changed the mod's description a bit.
+
+v1.0: 
+- Initial Release.
+```
+
+___
