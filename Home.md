@@ -20,6 +20,9 @@ ___
 ###### Patch Notes
 
 ```
+v1.0.1.1:
+- Fixed a bug where the Gilded Hearts potion gave Bleeding.
+
 v1.0.1:
 - The Kirin's max health was decreased from 850 to 750.
 - Price of the Gilded Hearts Potion was decreased from 4 gold to 3 gold 50 silver.
