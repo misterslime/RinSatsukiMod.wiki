@@ -20,7 +20,7 @@ ___
 ###### Patch Notes
 
 ```
-v1.0.1.2|:
+v1.0.1.2:
 - Fixed a bug that caused the Kirin's light aura to be green.
 
 v1.0.1.1:
