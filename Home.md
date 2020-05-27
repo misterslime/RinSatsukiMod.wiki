@@ -25,6 +25,7 @@ v1.0.1.2:
 
 v1.0.1.1:
 - Created a .lang file.
+- Changed the config slightly.
 - Fixed a bug where the Gilded Hearts potion gave Bleeding.
 
 v1.0.1:
