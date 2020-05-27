@@ -21,6 +21,7 @@ ___
 
 ```
 v1.0.1.1:
+- Created a .lang file.
 - Fixed a bug where the Gilded Hearts potion gave Bleeding.
 
 v1.0.1:
