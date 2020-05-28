@@ -1,6 +1,6 @@
 Welcome to the Rin Satsuki mod wiki!
 ___
-The Rin Satsuki mod is a small mod that adds content inspired by the scrapped [EoSD](https://en.touhouwiki.net/wiki/Embodiment_of_Scarlet_Devil) playable character [Rin Satsuki](https://en.touhouwiki.net/wiki/Rin_Satsuki). It currently contains a new Town NPC, 2 buffs, a vanity set, and 1 item.
+The Rin Satsuki mod is a small mod that adds content inspired by the scrapped [EoSD](https://en.touhouwiki.net/wiki/Embodiment_of_Scarlet_Devil) playable character [Rin Satsuki](https://en.touhouwiki.net/wiki/Rin_Satsuki). It currently contains a new Town NPC, 2 buffs, a vanity set, and 2 items.
 
 ***
 
@@ -11,15 +11,33 @@ The Rin Satsuki mod is a small mod that adds content inspired by the scrapped [E
 - [Rin Satsuki's Vanity Set](Rin-Satsuki-Vanity-Set)
 - [Gilded Hearts Potion](Gilded-Hearts-Potion)
   - [Golden Heart](Golden-Heart)
+- [Bottle of Vitality](Bottle-of-Vitality)
 
 ## Buffs
 - [Kirin's Blessing](Kirins-Blessing)
 - [Gilded Hearts](Gilded-Hearts)
+- [Heal Up](Heal-Up)
 
 ___
 ###### Patch Notes
 
 ```
+v1.0.2:
+- The Kirin drops leaves sometimes when moving.
+  - Leaf color depends on the biome she is in.
+  - She can also drop leaves when she is hurt.
+- Gilded Hearts Potion is now placeable.
+- Bottle of Vitality.
+  - Makes healing items restore 25% more life.
+  - Placeable.
+  - Bought from the Kirin for 2 gold on a blood moon.
+- The player drops leaves sometimes when moving with Rin's vanity set equipped.
+  - The type depends on the biome you are in.
+  - Toggleable with the config.
+- Removed the Kirin's ambient petal trail.
+- 6 new Kirin dialogue quotes.
+- Fixed the Gilded Hearts Potion's description. 
+
 v1.0.1.2:
 - Fixed a bug that caused the Kirin's light aura to be green.
 
