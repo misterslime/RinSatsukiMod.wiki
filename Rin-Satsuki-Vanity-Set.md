@@ -10,7 +10,9 @@
 
 The Rin Satsuki set is a set of vanity items consisting of Rin Satsuki's Ribbon and Rin Satsuki's Dress. Its male and female variants look identical.
 
-An option is available in the mod config for the set to be sold by the Clothier. This option is on by default, and if turned off the set will be sold by the [Kirin](Kirin). Regardless of whether it is on or off there is no legitimate way to get the set before the Kirin arrives.
+While moving the player sometimes drops leaves if the full set is equipped. Leaf color is dependent on biome. The player also drops leaves when hit. This can be disabled in the clientside config, and is enabled by default.
+
+An option is available in the serverside config for the set to be sold by the Clothier. This option is on by default, and if turned off the set will be sold by the [Kirin](Kirin). Regardless of whether it is on or off there is no legitimate way to get the set before the Kirin arrives.
 
 | Item | Cost | Availability |
 | --- | --- | --- |
@@ -22,5 +24,9 @@ An option is available in the mod config for the set to be sold by the Clothier.
 ___
 
 ##### History
+
+v1.0.2:
+- The player drops leaves sometimes when moving with Rin's vanity set equipped.
+  - The player also drops leaves when hit.
 
 v1.0: Introduced.
