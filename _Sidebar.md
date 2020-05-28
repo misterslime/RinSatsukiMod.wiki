@@ -7,6 +7,7 @@ ___
 
 ___
 - [**Home**](Home)
+- [Config](Config)
 ###### Town NPCs
   - [Kirin](Kirin)
 ###### Items
