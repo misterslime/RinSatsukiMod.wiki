@@ -13,7 +13,9 @@ ___
   - [Rin Satsuki's Vanity Set](Rin-Satsuki-Vanity-Set)
   - [Gilded Hearts Potion](Gilded-Hearts-Potion)
     - [Golden Heart](Golden-Heart)
+  - [Bottle of Vitality](Bottle-of-Vitality)
 ###### Buffs
   - [Kirin's Blessing](Kirins-Blessing)
   - [Gilded Hearts](Gilded-Hearts)
+  - [Heal Up](Heal-Up)
 ___
