@@ -20,14 +20,14 @@ When enemies are nearby, the Kirin will summon a Healing Spark, which will perio
 
 If 5 seconds have elapsed since the Kirin last took damage and her Healing Spark isn't summoned she will periodically heal 15 health every 2.5 seconds.
 
-Yellow petals trail from her feet while she's moving.
+Sometimes leaves fall from her dress while she's moving. The color of the leaf depends on her biome. She can also drop leaves when she gets hit.
 
 ![Spell](https://cdn.discordapp.com/attachments/701832459917983747/712097559497408542/KirinBuff.gif)
 
 ___
 
 ##### Dialog
-She currently has 11 dialog options:
+She currently has 17 dialog options:
 
 **Anytime:**
 * "What's your favorite color? My favorite colors are white and red. And maybe yellow too."
@@ -38,6 +38,15 @@ She currently has 11 dialog options:
 
 **When it is day time:**
 * "... It's peaceful here."
+* "It's really hot right now."
+
+**When it is night time:**
+* "You wanna buy something??"
+* "You want something??"
+* "Moonlight..."
+
+**When player is at half health:**
+* "You look tired."
 
 **When player clicks Heal:**
 * "Here you go!"
@@ -48,6 +57,7 @@ She currently has 11 dialog options:
 
 **When player clicks Heal without enough coins:**
 * "You can't afford that... Sorry!"
+* "I'm afraid I can't currently heal you..."
 
 **If the Party Girl is present:**
 * "Could you tell [name of Party Girl] to stop covering my house in glitter?"
@@ -82,6 +92,7 @@ ___
 | ![item](https://cdn.discordapp.com/attachments/701832459917983747/712116506955350127/Lifeforce_Potion.png) Lifeforce Potion | 2 ![gold](https://cdn.discordapp.com/attachments/701832459917983747/712070783257804820/Gold_Coin.png) 50 ![ssdl](https://cdn.discordapp.com/attachments/701832459917983747/712078182341148753/Silver_Coin.png) | When [Golem](https://terraria.gamepedia.com/Golem) has been defeated. |
 | ![item](https://cdn.discordapp.com/attachments/701832459917983747/712116505617104906/Life_Fruit.png) Life Fruit | 20 ![gold](https://cdn.discordapp.com/attachments/701832459917983747/712070783257804820/Gold_Coin.png) | When [Golem](https://terraria.gamepedia.com/Golem) has been defeated. |
 | ![item](https://cdn.discordapp.com/attachments/701832459917983747/712079121651597322/GildedHeartsPotion.png) Gilded Hearts Potion | 3 ![gold](https://cdn.discordapp.com/attachments/701832459917983747/712070783257804820/Gold_Coin.png) 50 ![ssdl](https://cdn.discordapp.com/attachments/701832459917983747/712078182341148753/Silver_Coin.png) | When [Plantera](https://terraria.gamepedia.com/Plantera) has been defeated. |
+| ![item](https://cdn.discordapp.com/attachments/701832459917983747/715373581554417664/BottleOfVitality.png) Bottle of Vitality | 1 ![gold](https://cdn.discordapp.com/attachments/701832459917983747/712070783257804820/Gold_Coin.png) | Blood moon. |
 | ![item](https://cdn.discordapp.com/attachments/701832459917983747/712112178643075152/Band_of_Regeneration.png) Band of Regeneration | 5 ![gold](https://cdn.discordapp.com/attachments/701832459917983747/712070783257804820/Gold_Coin.png) | Always available. |
 | ![Ribbon](https://cdn.discordapp.com/attachments/701832459917983747/712069861769216120/RinSatsuki_Head.png) Rin Satsuki's Ribbon | 2 ![Gold](https://cdn.discordapp.com/attachments/701832459917983747/712070783257804820/Gold_Coin.png) | Vanity set sold by Clothier option is off. |
 | ![Dress](https://cdn.discordapp.com/attachments/701832459917983747/712069836204671086/RinSatsuki_Body.png) Rin Satsuki's Dress | 5 ![Gold](https://cdn.discordapp.com/attachments/701832459917983747/712070783257804820/Gold_Coin.png) | Vanity set sold by Clothier option is off. |
@@ -89,6 +100,14 @@ ___
 ___
 
 ##### History
+
+v1.0.2:
+- Kirin now sells the Bottle of Vitality.
+- Removed the Kirin's ambient petal trail.
+- The Kirin drops leaves sometimes when moving.
+  - The color of the leaves depends on the biome she is in.
+  - She can also drop leaves when she is hurt.
+- 6 new Kirin dialogue quotes.
 
 v1.0.1:
 - Max health decreased from 850 to 750.
