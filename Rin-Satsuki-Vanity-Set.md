@@ -19,7 +19,7 @@ An option is available in the serverside config for the set to be sold by the Cl
 | ![Ribbon](https://cdn.discordapp.com/attachments/701832459917983747/712069861769216120/RinSatsuki_Head.png) Rin Satsuki's Ribbon | 2 ![Gold](https://cdn.discordapp.com/attachments/701832459917983747/712070783257804820/Gold_Coin.png) | The Kirin is in the world |
 | ![Dress](https://cdn.discordapp.com/attachments/701832459917983747/712069836204671086/RinSatsuki_Body.png) Rin Satsuki's Dress | 5 ![Gold](https://cdn.discordapp.com/attachments/701832459917983747/712070783257804820/Gold_Coin.png) | The Kirin is in the world |
 
-![Vanity](https://cdn.discordapp.com/attachments/701832459917983747/712075231354814494/Vanity_RinSatsuki.gif)
+![Vanity](https://cdn.discordapp.com/attachments/701832459917983747/715660787867189278/rinjump.gif)
 
 ___
 
