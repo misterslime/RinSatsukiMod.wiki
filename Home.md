@@ -1,4 +1,4 @@
-Welcome to the Rin Satsuki mod wiki!\n
+Welcome to the Rin Satsuki mod wiki!
 [Forum Post](https://forums.terraria.org/index.php?threads/rin-satsuki-mod.91066/)
 ___
 The Rin Satsuki mod is a small mod that adds content inspired by the scrapped [EoSD](https://en.touhouwiki.net/wiki/Embodiment_of_Scarlet_Devil) playable character [Rin Satsuki](https://en.touhouwiki.net/wiki/Rin_Satsuki). It currently contains a new Town NPC, 2 buffs, a vanity set, and 2 items.
