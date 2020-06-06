@@ -11,10 +11,3 @@
 The Bottle of Vitality is a buff potion that grants the [Heal Up](Heal-Up) buff when consumed, which causes all healing items to restore 25% more life. This lasts for 5 minutes, but can be canceled at any time by right-clicking the icon.
 
 It is sold by the [Kirin](Kirin) when a [Blood Moon](https://terraria.gamepedia.com/Blood_Moon) is happening. It can be placed on a table or platform.
-
-___
-
-##### History
-
-v1.0.2:
-- Introduced.
