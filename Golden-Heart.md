@@ -9,9 +9,3 @@
 | [Sell Price](https://terraria.gamepedia.com/Value) | N/A |
 
 Golden Hearts are power-ups which are dropped instead of [Hearts](https://terraria.gamepedia.com/Heart) if the player has the [Gilded Hearts](Gilded-Hearts) buff. They are not inventory items, but are instead instantly consumed and restore 50 health. They emit a pulsing yellow light.
-
-___
-
-##### History
-
-v1.0: Introduced.
