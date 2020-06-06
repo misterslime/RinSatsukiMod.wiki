@@ -20,13 +20,3 @@ An option is available in the serverside config for the set to be sold by the Cl
 | ![Dress](https://cdn.discordapp.com/attachments/701832459917983747/712069836204671086/RinSatsuki_Body.png) Rin Satsuki's Dress | 5 ![Gold](https://cdn.discordapp.com/attachments/701832459917983747/712070783257804820/Gold_Coin.png) | The Kirin is in the world |
 
 ![Vanity](https://cdn.discordapp.com/attachments/701832459917983747/715660787867189278/rinjump.gif)
-
-___
-
-##### History
-
-v1.0.2:
-- The player drops leaves sometimes when moving with Rin's vanity set equipped.
-  - The player also drops leaves when hit.
-
-v1.0: Introduced.
