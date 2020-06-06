@@ -11,9 +11,3 @@ All players will gain the following effects while within the range of the Kirin'
 * Visual effect: Yellow petal trail from feet while moving
 
 ![Visual Effect](https://cdn.discordapp.com/attachments/701832459917983747/712094081521680384/KirinBlessed.gif)
-
-___
-
-##### History
-
-v1.0: Introduced.
