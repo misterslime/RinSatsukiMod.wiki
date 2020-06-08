@@ -16,7 +16,7 @@ ___
 - A new status message appears when the Kirin arrives.
   - "The Kirin's aura enriches your world."
   - Hardmode herbs/mushrooms will begin spawning.
-- Added a new Permadeath mode that is enabled in the serverside config.
+- Added a new Permadeath mode that is enabled in the config.
   - Off by default.
   - If the Kirin dies while this is enabled then a new status message will appear and Hardmode plants will stop spawning.
   - She will not respawn even if Permadeath mode is turned off. If you want her back you have to make a new non-permadeath world.
@@ -61,7 +61,7 @@ ___
   - Healing potions are still sold by her.
 - Flowers can grow where the Kirin walks.
   - Only works if she is above 50% health.
-  - Can be turned off in the serverside config.
+  - Can be turned off in the config.
 - Replaced the Bottle of Vitality with the Vitality Potion.
 - Gilded Hearts Potion is crafted instead of bought
 - Potions are no longer placeable.
