@@ -13,17 +13,13 @@ The Rin Satsuki mod is a small mod that adds content inspired by the scrapped [E
 
 ## Items
 - [Accessories](Accessories)
-- [Herbs](Herbs)
-- [Mushrooms](Mushrooms)
-- [Planter boxes](Planter-boxes)
+- [Plants](Plants)
 - [Potions](Potions)
-- [Power-ups](Power-ups)
 - [Vanity sets](Vanity-sets)
 
 ## Mechanics
 - [Buffs](Buffs)
 - [Configuration options](Configuration-options)
 - [Debuffs](Debuffs)
-- [Recipes](Recipes)
 
 ___
