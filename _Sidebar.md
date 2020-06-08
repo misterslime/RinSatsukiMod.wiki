@@ -7,16 +7,17 @@ ___
 
 ___
 - [**Home**](Home)
-- [Config](Config)
+- [Patch Notes](Patch-Notes)
+- [Forum Post](https://forums.terraria.org/index.php?threads/rin-satsuki-mod.91066/)
 ###### Town NPCs
   - [Kirin](Kirin)
 ###### Items
-  - [Rin Satsuki's Vanity Set](Rin-Satsuki-Vanity-Set)
-  - [Gilded Hearts Potion](Gilded-Hearts-Potion)
-    - [Golden Heart](Golden-Heart)
-  - [Bottle of Vitality](Bottle-of-Vitality)
-###### Buffs
-  - [Kirin's Blessing](Kirins-Blessing)
-  - [Gilded Hearts](Gilded-Hearts)
-  - [Heal Up](Heal-Up)
+  - [Accessories](Accessories)
+  - [Plants](Plants)
+  - [Potions](Potions)
+  - [Vanity sets](Vanity-sets)
+###### Mechanics
+  - [Buffs](Buffs)
+  - [Configuration Options](Configuration-Options)
+  - [Debuffs](Debuffs)
 ___
