@@ -1,0 +1,135 @@
+Patch notes for the Rin Satsuki mod.
+
+##### Table of Contents
+- [**v1.0**](#v1.0)
+  - [v1.0.0.1](#v1.0.0.1)
+- [v1.0.1](#v1.0.1)
+  - [v1.0.1.1](#v1.0.1.1)
+  - [v1.0.1.2](#v1.0.1.2)
+- [v1.0.2](#v1.0.2)
+- [**v1.1**](#v1.1)
+
+___
+
+## v1.1:
+###### Additions
+- A new status message appears when the Kirin arrives.
+  - "The Kirin's aura enriches your world."
+  - Hardmode herbs/mushrooms will begin spawning.
+- Added a new Permadeath mode that is enabled in the serverside config.
+  - Off by default.
+  - If the Kirin dies while this is enabled then a new status message will appear and Hardmode plants will stop spawning.
+  - She will not respawn even if Permadeath mode is turned off. If you want her back you have to make a new non-permadeath world.
+- Added 3 leaf rings around the healing spark.
+  - The outermost one gives players and town npcs the Kirin's Blessing buff.
+  - The middle on lights enemies on fire.
+  - The innermost one inflicts Holy Inferno on enemies.
+- Added 9 new hardmode herbs and mushrooms.
+  - They begin spawning when the Kirin arrives.
+  - They will stop spawning if the Kirin dies and Permadeath is enabled.
+  - Their respective planter boxes have also been added.
+  - The Kirin starts selling them if you give one to her.
+- Added a new accessory: Nature's Shield!
+  - It summons a storm of leaves to defend you when you are hit.
+  - It has an equip texture!
+  - Obtained by combining all pre-hardmode herbs with a Jungle Rose at a workbench.
+- Added 12 new potions and a new flask.
+  - Eye-Color Change Potion randomizes your eye color.
+  - Flask of Holy Flames makes melee attacks inflict Holy Inferno.
+  - Glowing Potion is a throwable potion that makes things glow.
+  - Illuminator Potion illuminates projectiles.
+  - Iron Defense Potion makes defense 5% more effective.
+  - Lead Feet Potion makes you fall faster in liquids.
+  - Leaping Potion allows you to jump higher.
+  - Life Boost Potion increases your max life by 25.
+  - Life Steal Potion makes attacks have a chance to restore health.
+  - Midnight Potion increases all stats during the night.
+  - Pure Sight Potion allows you to see Corruption/Crimson tiles.
+  - Purifying Potion clears all debuffs.
+  - Saving Potion halves all mana costs.
+  - Sunfury Potion increases all stats in daytime.
+- 16 new Kirin dialogue options.
+- Support for Census - Town NPC Checklist.
+
+###### Changes
+- Decreased the distance that the Kirin buffs you.
+- The Kirin's gores won't appear unless Permadeath is enabled.
+  - She will instead teleport away with a status message.
+  - Hardmode plants will spawn half as often.
+- Significantly decreased the chance that leaves will drop from the Kirin and her vanity set.
+- The Kirin sells only herbs and mushrooms instead of potions.
+  - Healing potions are still sold by her.
+- Flowers can grow where the Kirin walks.
+  - Only works if she is above 50% health.
+  - Can be turned off in the serverside config.
+- Replaced the Bottle of Vitality with the Vitality Potion.
+- Gilded Hearts Potion is crafted instead of bought
+- Potions are no longer placeable.
+- The Kirin's chat options have pages.
+- Merged the Clientside and Serverside configs.
+
+###### Bugs
+- Fixed a bug that made the player's hands invisible if Rin's vanity set was worn.
+
+## v1.0.2:
+###### Additions
+- Bottle of Vitality.
+  - Makes healing items restore 25% more life.
+  - Placeable.
+  - Bought from the Kirin for 2 gold on a blood moon.
+- 6 new Kirin dialogue quotes.
+
+###### Changes
+- The Kirin drops leaves sometimes when moving.
+  - Leaf color depends on the biome she is in.
+  - She can also drop leaves when she is hurt.
+- Gilded Hearts Potion is now placeable.
+- The player drops leaves sometimes when moving with Rin's vanity set equipped.
+  - The type depends on the biome you are in.
+  - Toggleable with the config.
+- Removed the Kirin's ambient petal trail.
+
+###### Bugs
+- Fixed the Gilded Hearts Potion's description. 
+
+## v1.0.1.2:
+###### Bugs
+- Fixed a bug that caused the Kirin's light aura to be green.
+
+## v1.0.1.1:
+###### Additions
+- Created a .lang file.
+
+###### Changes
+- Changed the mod's config.
+
+###### Bugs
+- Fixed a bug where the Gilded Hearts potion gave Bleeding.
+
+## v1.0.1:
+###### Additions
+- 7 new Kirin dialogue quotes.
+
+###### Changes
+- The Kirin's max health was decreased from 850 to 750.
+- Price of the Gilded Hearts Potion was decreased from 4 gold to 3 gold 50 silver.
+- The Kirin will now heal herself.
+  - She will only heal herself if her spark is not active and 5 seconds have elapsed since she took damage.
+  - Heals by 15 health every 2.5 seconds.
+
+###### Bugs
+- Kirin's spark now blesses and heals town NPCs.
+
+## v1.0.0.1: 
+###### Changes
+- Changed the mod's description a bit.
+
+## v1.0: 
+###### Additions
+- Added the Kirin town NPC.
+  - A new npc that is a combination of the Nurse and the Dryad.
+  - Sells items that affect your health.
+- Added the Gilded Hearts Potion.
+  - Makes hearts gold and heal 50 life instead of 20.
+
+___
