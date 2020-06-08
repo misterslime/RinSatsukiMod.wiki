@@ -22,7 +22,7 @@ ___
 
 | Icon | Name | Effect |
 | --- | --- | --- |
-| ![flask](https://cdn.discordapp.com/attachments/701832459917983747/718944024811012147/HolyFlames.png) | Weapon Imbue: [Holy Flames](Holy Flames) | Melee attacks inflict Holy Inferno debuff on enemies |
+| ![flask](https://cdn.discordapp.com/attachments/701832459917983747/718944024811012147/HolyFlames.png) | [Weapon Imbue: Holy Flames](Holy-Flames) | Melee attacks inflict Holy Inferno debuff on enemies |
 
 ##### Other Buffs
 
