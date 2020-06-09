@@ -21,5 +21,6 @@ The Rin Satsuki mod is a small mod that adds content inspired by the scrapped [E
 - [Buffs](Buffs)
 - [Configuration options](Configuration-options)
 - [Debuffs](Debuffs)
+- [Status messages](Status-messages)
 
 ___
