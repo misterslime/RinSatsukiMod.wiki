@@ -20,4 +20,5 @@ ___
   - [Buffs](Buffs)
   - [Configuration Options](Configuration-Options)
   - [Debuffs](Debuffs)
+  - [Status messages](Status-messages)
 ___
