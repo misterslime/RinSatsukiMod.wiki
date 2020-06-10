@@ -39,21 +39,25 @@ She currently has 33 dialog options:
 * "How did I get here?"
 
 **When it is day time:**
-* "... It's peaceful here."
-* "You wouldn't happen to be good at headpats would you?"
 * "Good to see you, friend!"
 * "I once saw a cat turn into a cat."
+
+**No Solar Eclipse happening:**
+* "... It's peaceful here."
+* "You wouldn't happen to be good at headpats would you?"
 * "It's really hot right now."
+
+**During a Solar Eclipse:**
+* "Good luck! I'll be cheering you on from the shadows!"
 
 **When it is night time:**
 * "You wanna buy something??"
 * "You want something??"
 * "Why are you up this late?"
-* "Moonlight..."
-* "I find it weird that I don't sleep."
+* "I find it weird that I don't sleep anymore."
 
-**During an Eclipse:**
-* "Good luck! I'll be cheering you on from the shadows!"
+**During a Blood Moon:**
+* "Moonlight..."
 
 **During a Blood Moon while Calamity Mod is enabled:**
 * "I feel like I'm being watched..."
