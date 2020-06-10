@@ -8,8 +8,12 @@ Patch notes for the Rin Satsuki mod.
   - [v1.0.1.2](#v1012)
 - [v1.0.2](#v102)
 - [**v1.1**](#v11)
+  - [v1.1.0.1](#v1101)
 
 ___
+## v1.1.0.1:
+###### Changes
+- Updated the Kirin's sitting texture.
 
 ## v1.1:
 ###### Additions
