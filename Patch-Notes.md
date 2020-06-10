@@ -9,8 +9,19 @@ Patch notes for the Rin Satsuki mod.
 - [v1.0.2](#v102)
 - [**v1.1**](#v11)
   - [v1.1.0.1](#v1101)
+  - [v1.1.0.2](#1102)
 
 ___
+## v1.1.0.2:
+###### Changes
+- Rearranged the Kirin's lines a bit.
+
+###### Bugs
+- Fixed a bug that caused chat messages to not work in multiplayer.
+- Fixed a bug that stopped the Kirin's Curio Trader dialogue from happening.
+- Fixed a bug that caused Skynip, Glowthistle, and Lavashine to unlock Fairymint.
+- Fixed a bug that caused Stone Mushrooms to unlock Illuminated Mushrooms.
+
 ## v1.1.0.1:
 ###### Changes
 - Updated the Kirin's sitting texture.
