@@ -13,10 +13,6 @@ Patch notes for the Rin Satsuki mod.
   - [v1.1.0.3](#v1103)
 
 ___
-## v1.1.0.3:
-###### Bugs
-- The Kirin's healing spark inflicted Holy Inferno no matter where it was relative to an enemy.
-
 ## v1.1.0.2:
 ###### Changes
 - Rearranged the Kirin's lines a bit.
