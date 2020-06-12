@@ -4,6 +4,7 @@ The Rin Satsuki mod is a small mod that adds content inspired by the scrapped [E
 
 [**Forum Post**](https://forums.terraria.org/index.php?threads/rin-satsuki-mod.91066/)\
 [Patch Notes](Patch-Notes)
+[Mod Calls](Mod-Calls)
 
 ***
 ###### Features
