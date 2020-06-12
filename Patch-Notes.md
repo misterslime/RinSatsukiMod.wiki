@@ -11,8 +11,15 @@ Patch notes for the Rin Satsuki mod.
   - [v1.1.0.1](#v1101)
   - [v1.1.0.2](#v1102)
   - [v1.1.0.3](#v1103)
+  - [v1.1.0.4](#v1104)
 
 ___
+## v1.1.0.4:
+###### Additions
+- Added Mod Calls for the mod.
+- Modders can now add chat lines for the Kirin.
+- _Completely_ overhauled the way chat lines are handled.
+
 ## v1.1.0.3:
 ###### Bugs
 - The Kirin's heal spark inflicted Holy Inferno farther than it should.
