@@ -5,7 +5,7 @@ ___
 | --- | --- | --- |
 | KirinStatus | (bool) Whether the specified value is true or false. | (string) The event you want to have queried. |
 | DiscoveredPlant | (bool) Whether the plant specified is being sold by the Kirin. | (string) The plant to check for. |
-| AddKirinChatMessage | Adds a chat line to the Kirin. | (string) The chat line to add.<br>(int) Where it will appear:<br> - 0 = normal chat message<br> - 1 = player clicks heal<br> - 2 = player gives a plant<br>(bool) What conditions the line appears in. |
+| AddKirinChatMessage | Adds a chat line to the Kirin. | (string) The chat line to add.<br>(int) Where it will appear:<br> 0 = normal chat message<br> 1 = player clicks heal<br> 2 = player gives a plant<br>(bool) What conditions the line appears in. |
 | GetKirinHealCost | (int) The price that the Kirin would heal you for. | (Player) The player to check. |
 ___
 ##### Aliases
