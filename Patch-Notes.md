@@ -18,6 +18,8 @@ ___
 ###### Additions
 - Added Mod Calls for the mod.
 - Modders can now add chat lines for the Kirin.
+
+###### Changes
 - _Completely_ overhauled the way chat lines are handled.
 
 ## v1.1.0.3:
