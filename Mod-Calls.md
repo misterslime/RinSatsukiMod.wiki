@@ -58,7 +58,7 @@ namespace Example.NPCs
                 // Add a chat line that appears in day time
                 rinSatsukiMod.Call("AddKirinChatMessage", "Hi!", 0, Main.dayTime);
 
-                // Add a chat line that appears when the player clicks heal and the player is at half health
+                // Add a chat line that appears when the player clicks heal and is at half health
                 // The line only appears if the player can afford it
                 rinSatsukiMod.Call("AddKirinChatMessage", "You're almost dead", 1, player.statLife < player.statLifeMax2 / 2 && player.CanBuyItem(healCost));
 
