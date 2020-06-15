@@ -56,7 +56,7 @@ She currently has 36 dialog options:
 **When it is night time:**
 * "You wanna buy something??"
 * "You want something??"
-* "I find it weird that I don't sleep anymore."
+* "I find it weird that I don't need to sleep anymore."
 
 **No Blood Moon or Invasion:**
 * "Why are you up this late?"
