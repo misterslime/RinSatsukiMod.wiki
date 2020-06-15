@@ -27,7 +27,7 @@ When 5 seconds have elapsed since the Kirin last took damage and her Healing Spa
 ___
 
 ##### Dialog
-She currently has 33 dialog options:
+She currently has 36 dialog options:
 
 **Anytime:**
 * "What's your favorite color? My favorite colors are white and red. And maybe yellow too."
@@ -43,9 +43,12 @@ She currently has 33 dialog options:
 * "I once saw a cat turn into a cat."
 
 **No Solar Eclipse happening:**
+* "It's really hot right now."
+* "I don't remember the sun being THIS hot!"
+
+**No Solar Eclipse or Invasion:**
 * "... It's peaceful here."
 * "You wouldn't happen to be good at headpats would you?"
-* "It's really hot right now."
 
 **During a Solar Eclipse:**
 * "Good luck! I'll be cheering you on from the shadows!"
@@ -53,11 +56,14 @@ She currently has 33 dialog options:
 **When it is night time:**
 * "You wanna buy something??"
 * "You want something??"
-* "Why are you up this late?"
 * "I find it weird that I don't sleep anymore."
+
+**No Blood Moon or Invasion:**
+* "Why are you up this late?"
 
 **During a Blood Moon:**
 * "Moonlight..."
+* "I heard staring at a blood moon drives you mad."
 
 **During a Blood Moon while Calamity Mod is enabled:**
 * "I feel like I'm being watched..."
@@ -72,6 +78,9 @@ She currently has 33 dialog options:
 
 **When player is at half health:**
 * "You look tired."
+
+**When player is at 25% health and there is no invasion happening:**
+* "What happened to you?"
 
 **When player clicks Heal:**
 * "Here you go!"
@@ -91,7 +100,6 @@ She currently has 33 dialog options:
 **If the Gensokyo mod is loaded and the Curio Trader is present:**
 * "Rinnosuke is here?"
 * "How did Rinnosuke get here?"
-
 ___
 
 ##### Items Sold
