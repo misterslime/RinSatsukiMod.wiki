@@ -5,8 +5,8 @@
 
 | Name | Value |
 | --- | --- |
-| Health | 750 |
-| Defense | 22 |
+| Health | 250 |
+| Defense | 15 |
 | KB Resist | 50% |
 
 The Kirin is a hardmode [Town NPC](https://terraria.gamepedia.com/NPCs) that will spawn once the following criteria have been met:
