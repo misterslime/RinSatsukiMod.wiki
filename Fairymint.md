@@ -33,7 +33,7 @@ ___
       <img src="https://gamepedia.cursecdn.com/terraria_gamepedia/9/9e/Meteorite.png?version=1271c689932eaf33df7b30721e8ac764"> Meteorite<br>
       <img src="https://cdn.discordapp.com/attachments/701832459917983747/718890142441537596/Fairymint.png"> Fairymint
     </td>
-    <td class="tg-0pky" rowspan="4">
+    <td class="tg-0pky" rowspan="5">
       <img src="https://cdn.discordapp.com/attachments/701832459917983747/718954547393069076/Bottle_crafting_station.png"> Placed Bottle<br>or<br>
       <img src="https://cdn.discordapp.com/attachments/701832459917983747/718954549104214036/Alchemy_Table.png"> Alchemy Table
     </td>
