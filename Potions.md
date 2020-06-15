@@ -30,6 +30,7 @@ ___
 | --- | --- |
 | ![pure](https://cdn.discordapp.com/attachments/701832459917983747/718941437864968293/PurifyingPotion.png) [Purifying Potion](Purifying-Potion) | Clears all debuffs. |
 | ![eye](https://cdn.discordapp.com/attachments/701832459917983747/718941585965842442/EyeColorChangePotion.png) [Eye-Color Change Potion](Eye-Color-Change-Potion) | Randomizes eye color. |
+| ![die](https://cdn.discordapp.com/attachments/701832459917983747/722128644872470528/ReturnPotion.png) [Return Potion](Return-Potion) | Returns you to the location you died last. |
 
 ##### Flasks
 
