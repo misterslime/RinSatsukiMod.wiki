@@ -25,6 +25,21 @@ ___
 <tbody>
   <tr>
     <td class="tg-0pky">
+      <img src="https://cdn.discordapp.com/attachments/701832459917983747/722125821489184768/EqualizerPotion.png">
+      <a href="https://github.com/misterslime/RinSatsukiMod/wiki/Equalizer-Potion"> Equalizer Potion</a>
+    </td>
+    <td class="tg-0pky">
+      <img src="https://cdn.discordapp.com/attachments/701832459917983747/712115078635454484/Bottled_Water.png"> Bottled Water<br>
+      <img src="https://gamepedia.cursecdn.com/terraria_gamepedia/9/9e/Meteorite.png?version=1271c689932eaf33df7b30721e8ac764"> Meteorite<br>
+      <img src="https://cdn.discordapp.com/attachments/701832459917983747/718890142441537596/Fairymint.png"> Fairymint
+    </td>
+    <td class="tg-0pky" rowspan="4">
+      <img src="https://cdn.discordapp.com/attachments/701832459917983747/718954547393069076/Bottle_crafting_station.png"> Placed Bottle<br>or<br>
+      <img src="https://cdn.discordapp.com/attachments/701832459917983747/718954549104214036/Alchemy_Table.png"> Alchemy Table
+    </td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">
       <img src="https://cdn.discordapp.com/attachments/701832459917983747/718941353245016124/IlluminatorPotion.png">
       <a href="https://github.com/misterslime/RinSatsukiMod/wiki/Illuminator-Potion"> Illuminator Potion</a>
     </td>
@@ -32,10 +47,6 @@ ___
       <img src="https://cdn.discordapp.com/attachments/701832459917983747/712115078635454484/Bottled_Water.png"> Bottled Water<br>
       <img src="https://cdn.discordapp.com/attachments/701832459917983747/718890135457890384/Lavashine.png"> Lavashine<br>
       <img src="https://cdn.discordapp.com/attachments/701832459917983747/718890142441537596/Fairymint.png"> Fairymint
-    </td>
-    <td class="tg-0pky" rowspan="4">
-      <img src="https://cdn.discordapp.com/attachments/701832459917983747/718954547393069076/Bottle_crafting_station.png"> Placed Bottle<br>or<br>
-      <img src="https://cdn.discordapp.com/attachments/701832459917983747/718954549104214036/Alchemy_Table.png"> Alchemy Table
     </td>
   </tr>
   <tr>
