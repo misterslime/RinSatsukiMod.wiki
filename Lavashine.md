@@ -33,7 +33,7 @@ ___
       <img src="https://cdn.discordapp.com/attachments/701832459917983747/718890135457890384/Lavashine.png"> Lavashine<br>
       <img src="https://cdn.discordapp.com/attachments/701832459917983747/718890142441537596/Fairymint.png"> Fairymint
     </td>
-    <td class="tg-0pky" rowspan="2">
+    <td class="tg-0pky" rowspan="3">
       <img src="https://cdn.discordapp.com/attachments/701832459917983747/718954547393069076/Bottle_crafting_station.png"> Placed Bottle<br>or<br>
       <img src="https://cdn.discordapp.com/attachments/701832459917983747/718954549104214036/Alchemy_Table.png"> Alchemy Table
     </td>
@@ -51,6 +51,17 @@ ___
       <img src="https://cdn.discordapp.com/attachments/701832459917983747/718890142441537596/Fairymint.png"> Fairymint<br>
       <img src="https://cdn.discordapp.com/attachments/701832459917983747/718890137366429746/Skynip.png"> Skynip<br>
       <img src="https://cdn.discordapp.com/attachments/701832459917983747/718890144035242064/Glowthistle.png"> Glowthistle<br>
+      <img src="https://cdn.discordapp.com/attachments/701832459917983747/718890135457890384/Lavashine.png"> Lavashine
+    </td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">
+      <img src="https://cdn.discordapp.com/attachments/701832459917983747/722128644872470528/ReturnPotion.png">
+      <a href="https://github.com/misterslime/RinSatsukiMod/wiki/Return-Potion"> Return Potion</a>
+    </td>
+    <td class="tg-0pky">
+      <img src="https://cdn.discordapp.com/attachments/701832459917983747/712115078635454484/Bottled_Water.png"> Bottled Water<br>
+      <img src="https://gamepedia.cursecdn.com/terraria_gamepedia/0/02/Soul_of_Night.gif?version=e92ad19926d937d28f081bbc28c0eacd"> Soul of Night<br>
       <img src="https://cdn.discordapp.com/attachments/701832459917983747/718890135457890384/Lavashine.png"> Lavashine
     </td>
   </tr>
