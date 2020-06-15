@@ -5,6 +5,7 @@ ___
 
 | Icon | Name | Effect |
 | --- | --- | --- |
+| ![Buff Icon](https://cdn.discordapp.com/attachments/701832459917983747/722125857669382194/Equality.png) | [Equality](Equality) | Receive half damage and deal half damage |
 | ![Buff Icon](https://cdn.discordapp.com/attachments/701832459917983747/712068271343534121/GildedHearts.png) | [Gilded Hearts](Gilded-Hearts) | Hearts are gold and heal 50 life |
 | ![Buff Icon](https://cdn.discordapp.com/attachments/701832459917983747/715375795283165326/HealUp.png) | [Heal Up](Heal-Up) | Healing items heal 25% more life |
 | ![buff](https://cdn.discordapp.com/attachments/701832459917983747/718947314441519124/Illumination.png) | [Illumination](Illumination) | Highlights projectiles |
