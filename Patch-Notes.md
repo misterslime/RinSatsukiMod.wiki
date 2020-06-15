@@ -12,8 +12,29 @@ Patch notes for the Rin Satsuki mod.
   - [v1.1.0.2](#v1102)
   - [v1.1.0.3](#v1103)
   - [v1.1.0.4](#v1104)
+- [v1.1.1](#v111)
 
 ___
+## 1.1.1:
+###### Additions
+- Added 2 new potions: Equalizer and Return.
+  - Return Potion will return you to your last death position.
+  - Equalizer Potion makes you receive half damage and deal half damage.
+- 3 new Kirin dialogue quotes.
+
+###### Changes
+- Rearranged the Kirin's chat messages again.
+- The Kirin's defense is now 22.
+- Modded herbs can be planted on ALL the new planter boxes.
+- Mushrooms can be broken in one hit.
+- Mushroom tile sprites rotate depending on if their X position is odd or even.
+- Seeds can be planted on tiles that their herb spawns on.
+
+###### Bugs
+- Skynip didn't generate in the sky.
+- Hardmode plant tiles were invisible sometimes.
+- Vanilla herbs could be placed in spots occupied by modded herbs.
+
 ## v1.1.0.4:
 ###### Additions
 - Added Mod Calls for the mod.
