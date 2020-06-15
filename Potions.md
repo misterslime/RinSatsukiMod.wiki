@@ -6,6 +6,7 @@ ___
 
 | Potion | Buff | Duration |
 | --- | --- | --- |
+| ![Item](https://cdn.discordapp.com/attachments/701832459917983747/722125821489184768/EqualizerPotion.png) [Equalizer Potion Potion](Equalizer-Potion) | ![Buff Icon](https://cdn.discordapp.com/attachments/701832459917983747/722125857669382194/Equality.png) Equality | 30 seconds |
 | ![Item](https://cdn.discordapp.com/attachments/701832459917983747/712079121651597322/GildedHeartsPotion.png) [Gilded Hearts Potion](Gilded-Hearts-Potion) | ![Buff Icon](https://cdn.discordapp.com/attachments/701832459917983747/712068271343534121/GildedHearts.png) Gilded Hearts | 8 minutes |
 | ![potion](https://cdn.discordapp.com/attachments/701832459917983747/718941353245016124/IlluminatorPotion.png) [Illuminator Potion](Illuminator-Potion) | ![buff](https://cdn.discordapp.com/attachments/701832459917983747/718947314441519124/Illumination.png) Illumination | 8 minutes |
 | ![potion](https://cdn.discordapp.com/attachments/701832459917983747/718941354616422440/IronDefensePotion.png) [Iron Defense Potion](Iron-Defense-Potion) | ![buff](https://cdn.discordapp.com/attachments/701832459917983747/718947332925816932/IronDefense.png) Iron Defense | 5 minutes |
