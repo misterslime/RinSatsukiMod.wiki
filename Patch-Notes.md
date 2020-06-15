@@ -15,7 +15,7 @@ Patch notes for the Rin Satsuki mod.
 - [v1.1.1](#v111)
 
 ___
-## 1.1.1:
+## v1.1.1:
 ###### Additions
 - Added 2 new potions: Equalizer and Return.
   - Return Potion will return you to your last death position.
