@@ -13,8 +13,19 @@ Patch notes for the Rin Satsuki mod.
   - [v1.1.0.3](#v1103)
   - [v1.1.0.4](#v1104)
 - [v1.1.1](#v111)
+  - [v1.1.0.1](#v1111)
 
 ___
+## v1.1.1.1:
+
+###### Changes
+- Nerfed the Kirin
+  - Max life is 250
+  - Defense is 15
+
+###### Bugs
+- The mod wouldn't unload properly
+
 ## v1.1.1:
 ###### Additions
 - Added 2 new potions: Equalizer and Return.
