@@ -1,6 +1,6 @@
 > How did I get here?
 
-| ![Rin Satsuki](https://cdn.discordapp.com/attachments/701832459917983747/718940494670856292/RinSatsuki.png) |
+| ![Rin Satsuki](https://cdn.discordapp.com/attachments/701832459917983747/722873404805349447/RinSatsuki.png) |
 | --- |
 
 | Name | Value |
