@@ -14,10 +14,19 @@ Patch notes for the Rin Satsuki mod.
   - [v1.1.0.4](#v1104)
 - [v1.1.1](#v111)
   - [v1.1.0.1](#v1111)
+  - [v1.1.0.2](#v1112)
 
 ___
-## v1.1.1.1:
+## v1.1.1.2:
+###### Changes
+- Slightly changed the Kirin's eye texture.
+- The Kirin's eyes are open when 'attacking.'
+- Planter boxes connect with eachother.
 
+###### Bugs
+- Plants didn't generate for everyone on multiplayer.
+
+## v1.1.1.1:
 ###### Changes
 - Nerfed the Kirin
   - Max life is 250
