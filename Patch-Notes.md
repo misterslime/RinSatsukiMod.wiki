@@ -44,6 +44,7 @@ ___
 ###### Bugs
 - Skynip didn't generate in the sky.
 - Hardmode plant tiles were invisible sometimes.
+  - Please note that plants already generated will stay broken.
 - Vanilla herbs could be placed in spots occupied by modded herbs.
 
 ## v1.1.0.4:
