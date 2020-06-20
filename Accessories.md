@@ -6,5 +6,5 @@ ___
 | Accessory | Source | Effect | Visible on Character |
 | --- | --- | --- | --- |
 | ![item](https://cdn.discordapp.com/attachments/701832459917983747/718926242891431967/NaturesShield.png) [Nature's Shield](Natures-Shield) | Crafted at a [work bench](https://terraria.gamepedia.com/Work_Benches). | Summons a leaf storm when hit. | ![palyer](https://cdn.discordapp.com/attachments/701832459917983747/718927035778728017/nat.png) |
-| ![light](https://cdn.discordapp.com/attachments/701832459917983747/724039240337457212/StarOfLight.png) [Star of Light](Star-of-Light) | Dropped by an [Imperfect Slime](Imperfect-Slime) | ![No](https://gamepedia.cursecdn.com/terraria_gamepedia/0/0c/Tango_Cross1.png?version=2eb10214815a5e9203bbcf5b152c0c4f) |
+| ![light](https://cdn.discordapp.com/attachments/701832459917983747/724039240337457212/StarOfLight.png) [Star of Light](Star-of-Light) | Dropped by an [Imperfect Slime](Imperfect-Slime) | Immunity to [Decay](Decay) | ![No](https://gamepedia.cursecdn.com/terraria_gamepedia/0/0c/Tango_Cross1.png?version=2eb10214815a5e9203bbcf5b152c0c4f) |
 ___
