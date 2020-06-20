@@ -5,7 +5,7 @@
 
 | Name | Value |
 | --- | --- |
-| [Rarity](https://terraria.gamepedia.com/Rarity) | ![Pink](https://cdn.discordapp.com/attachments/701832459917983747/712078179182968842/Rarity_color_5_big.png) |
+| [Rarity](https://terraria.gamepedia.com/Rarity) | ![Pink](https://cdn.discordapp.com/attachments/701832459917983747/712078180734730302/Rarity_color_7_big.png) |
 | [Sell Price](https://terraria.gamepedia.com/Value) | 2 ![Silver](https://cdn.discordapp.com/attachments/701832459917983747/712078182341148753/Silver_Coin.png) |
 
 The Pure Sight Potion is a buff potion that grants the [Pure Sight](Pure-Sight) buff when consumed, which allows you to see Corruption/Crimson tiles. This lasts for 8 minutes, but can be canceled at any time by right-clicking the icon.
