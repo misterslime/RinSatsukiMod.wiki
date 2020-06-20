@@ -12,16 +12,16 @@ The Rin Satsuki mod is a small mod that adds content inspired by the scrapped [E
 ## Town NPCs
 - [Kirin](Kirin)
 
-## Items
+## Features
 - [Accessories](Accessories)
+- [Buffs](Buffs)
+- [Debuffs](Debuffs)
 - [Plants](Plants)
 - [Potions](Potions)
 - [Vanity sets](Vanity-sets)
 
 ## Mechanics
-- [Buffs](Buffs)
 - [Configuration options](Configuration-options)
-- [Debuffs](Debuffs)
 - [Status messages](Status-messages)
 
 ___
