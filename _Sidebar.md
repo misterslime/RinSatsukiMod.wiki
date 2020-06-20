@@ -12,14 +12,14 @@ ___
 - [Forum Post](https://forums.terraria.org/index.php?threads/rin-satsuki-mod.91066/)
 ###### Town NPCs
   - [Kirin](Kirin)
-###### Items
+###### Features
   - [Accessories](Accessories)
+  - [Buffs](Buffs)
+  - [Debuffs](Debuffs)
   - [Plants](Plants)
   - [Potions](Potions)
   - [Vanity sets](Vanity-sets)
 ###### Mechanics
-  - [Buffs](Buffs)
   - [Configuration Options](Configuration-Options)
-  - [Debuffs](Debuffs)
   - [Status messages](Status-messages)
 ___
