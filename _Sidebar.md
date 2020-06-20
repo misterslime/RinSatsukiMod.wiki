@@ -16,6 +16,7 @@ ___
   - [Accessories](Accessories)
   - [Buffs](Buffs)
   - [Debuffs](Debuffs)
+  - [Enemies](Enemies)
   - [Plants](Plants)
   - [Potions](Potions)
   - [Vanity sets](Vanity-sets)
