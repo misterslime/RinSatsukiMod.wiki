@@ -27,7 +27,7 @@ When 5 seconds have elapsed since the Kirin last took damage and her Healing Spa
 ___
 
 ##### Dialog
-She currently has 36 dialog options:
+She currently has 41 dialog options:
 
 **Anytime:**
 * "What's your favorite color? My favorite colors are white and red. And maybe yellow too."
@@ -52,6 +52,7 @@ She currently has 36 dialog options:
 
 **During a Solar Eclipse:**
 * "Good luck! I'll be cheering you on from the shadows!"
+* "That's a lot of enemies."
 
 **When it is night time:**
 * "You wanna buy something??"
@@ -68,16 +69,26 @@ She currently has 36 dialog options:
 **During a Blood Moon while Calamity Mod is enabled:**
 * "I feel like I'm being watched..."
 
+**During a Pumpkin Moon:**
+* "I don't think that's how halloween is celebrated."
+
 **During a party:**
 * "I'd invite my friends to a party, but they're both in another universe."
 * "This party is missing someone..."
 
+**During a party at night:**
+* "...You're cute."
+
 **When the player gives a herb:**
 * "...What's this?"
 * "Thank you!"
+* "Haven't seen this before!"
 
 **When player is at half health:**
 * "You look tired."
+
+**When player is at 25% health:**
+* "That's a lot of damage..."
 
 **When player is at 25% health and there is no invasion happening:**
 * "What happened to you?"
