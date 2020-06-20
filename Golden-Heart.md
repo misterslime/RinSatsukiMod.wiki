@@ -1,7 +1,7 @@
 > A golden heart!
 
-| ![item](https://cdn.discordapp.com/attachments/701832459917983747/712084384047562832/GoldenHeart.png) |
-| --- |
+| ![item](https://cdn.discordapp.com/attachments/701832459917983747/712084384047562832/GoldenHeart.png) | ![c](https://cdn.discordapp.com/attachments/701832459917983747/724040683979014154/GoldenCandyApple.png) | ![c](https://cdn.discordapp.com/attachments/701832459917983747/724040685606666260/GoldenCandyCane.png) |
+| --- | --- | --- |
 
 | Name | Value |
 | --- | --- |
