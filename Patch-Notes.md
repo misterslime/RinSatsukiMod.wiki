@@ -15,8 +15,29 @@ Patch notes for the Rin Satsuki mod.
 - [v1.1.1](#v111)
   - [v1.1.1.1](#v1111)
   - [v1.1.1.2](#v1112)
+- [v1.1.2](#v112)
 
 ___
+## v1.1.2:
+###### Additions
+- Added golden versions of the Candy Cane and Candy Apple.
+- Added a new enemy: Imperfect Slime!
+  - It starts out resting until the player gets close.
+  - It inflicts Decay, which combines the effects of Blackout and Poison.
+  - Immune to most player-inflicted debuffs.
+  - Ignores mechanics that revive you.
+- Added a new accessory: Star of Light
+  - Grants immunity to decay.
+  - 2% chance of dropping from Imperfect Slime. (4% in expert mode)
+- 6 new death messages.
+- 5 new kirin dialogue options.
+
+###### Changes
+- Pure Sight Potions and Purifying Potions are now lime rarity.
+- The Kirin's ribbon disappears in parties.
+  - Party Hat is higher.
+- Glowing doesn't change the player's skin.
+
 ## v1.1.1.2:
 ###### Changes
 - Slightly changed the Kirin's eye texture.
