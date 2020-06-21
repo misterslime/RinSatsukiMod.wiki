@@ -28,7 +28,7 @@ ___
 ###### Changes
 - Planter boxes have a map entry.
 - Plants now glow.
-- The Kirin's attack animation is different
+- The Kirin's attack animation is different.
 
 ###### Bugs
 - Imperfect Slime's death messages didn't appear.
