@@ -16,8 +16,17 @@ Patch notes for the Rin Satsuki mod.
   - [v1.1.1.1](#v1111)
   - [v1.1.1.2](#v1112)
 - [v1.1.2](#v112)
-
+  - [v1.1.2.1](#v1121)
 ___
+## v1.1.2.1
+###### Changes
+- Planter boxes have a map entry.
+- Plants now glow.
+- The Kirin's attack animation is different
+
+###### Bugs
+- Imperfect Slime's death messages didn't appear.
+
 ## v1.1.2:
 ###### Additions
 - Added golden versions of the Candy Cane and Candy Apple.
