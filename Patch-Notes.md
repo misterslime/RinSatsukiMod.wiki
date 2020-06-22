@@ -19,12 +19,12 @@ Patch notes for the Rin Satsuki mod.
   - [v1.1.2.1](#v1121)
   - [v1.1.2.2](#v1122)
 ___
-## v1.1.2.2
+## v1.1.2.2:
 ###### Bugs
 - Skynip and Glowthistle planter boxes weren't considered planter boxes.
 - Hardmode herbs could be planted in places occupied by other hardmode herbs.
 
-## v1.1.2.1
+## v1.1.2.1:
 ###### Changes
 - Planter boxes have a map entry.
 - Plants now glow.
