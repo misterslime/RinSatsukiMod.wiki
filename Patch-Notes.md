@@ -18,7 +18,16 @@ Patch notes for the Rin Satsuki mod.
 - [v1.1.2](#v112)
   - [v1.1.2.1](#v1121)
   - [v1.1.2.2](#v1122)
+  - [v1.1.2.3](#v1123)
 ___
+v1.1.2.3:
+###### Changes
+- The Dryad sells planter boxes after bosses have been defeated.
+- Planter boxes are sold for 1 silver.
+- The alternate evil plant is sold after Golem is defeated.
+  - Applies to planter boxes too.
+- Weeds grow on planter boxes.
+
 ## v1.1.2.2:
 ###### Bugs
 - Skynip and Glowthistle planter boxes weren't considered planter boxes.
