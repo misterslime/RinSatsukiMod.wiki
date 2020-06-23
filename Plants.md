@@ -2,14 +2,14 @@ There are currently 6 different types of herbs and 3 types of mushroom added. In
 
 | Planter Box | Availability |
 | --- | --- |
-| ![PlantBox](https://cdn.discordapp.com/attachments/701832459917983747/718934752794509422/BloodlilyPlanterBox.png) | After one Mechanical Boss is defeated (only in Crimson worlds) |
-| ![PlantBox](https://cdn.discordapp.com/attachments/701832459917983747/718934753969045514/EbonstalkPlanterBox.png) | After one Mechanical Boss is defeated (only in Corruption worlds) |
-| ![PlantBox](https://cdn.discordapp.com/attachments/701832459917983747/718934755281862666/FairymintPlanterBox.png) | After two Mechanical Bosses are defeated |
-| ![PlantBox](https://cdn.discordapp.com/attachments/701832459917983747/718934751536218132/SkynipPlanterBox.png) | After all Mechanical Bosses are defeated |
-| ![PlantBox](https://cdn.discordapp.com/attachments/701832459917983747/718934756850532412/GlowthistlePlanterBox.png) | After Plantera is defeated |
-| ![PlantBox](https://cdn.discordapp.com/attachments/701832459917983747/718934752794509422/BloodlilyPlanterBox.png) | After Golem is defeated (only in Crimson worlds) |
-| ![PlantBox](https://cdn.discordapp.com/attachments/701832459917983747/718934753969045514/EbonstalkPlanterBox.png) | After Golem is defeated (only in Corruption worlds) |
-| ![PlantBox](https://cdn.discordapp.com/attachments/701832459917983747/718934758406619136/LavashinePlanterBox.png) | After Lunatic Cultist is defeated |
+| ![PlantBox](https://cdn.discordapp.com/attachments/701832459917983747/718934752794509422/BloodlilyPlanterBox.png) Bloodlily Planter Box | After one Mechanical Boss is defeated (only in Crimson worlds) |
+| ![PlantBox](https://cdn.discordapp.com/attachments/701832459917983747/718934753969045514/EbonstalkPlanterBox.png) Ebonstalk Planter Box | After one Mechanical Boss is defeated (only in Corruption worlds) |
+| ![PlantBox](https://cdn.discordapp.com/attachments/701832459917983747/718934755281862666/FairymintPlanterBox.png) Fairymint Planter Box  | After two Mechanical Bosses are defeated |
+| ![PlantBox](https://cdn.discordapp.com/attachments/701832459917983747/718934751536218132/SkynipPlanterBox.png) Skynip Planter Box | After all Mechanical Bosses are defeated |
+| ![PlantBox](https://cdn.discordapp.com/attachments/701832459917983747/718934756850532412/GlowthistlePlanterBox.png) Glowthistle Planter Box | After Plantera is defeated |
+| ![PlantBox](https://cdn.discordapp.com/attachments/701832459917983747/718934752794509422/BloodlilyPlanterBox.png) Bloodlily Planter Box | After Golem is defeated (only in Crimson worlds) |
+| ![PlantBox](https://cdn.discordapp.com/attachments/701832459917983747/718934753969045514/EbonstalkPlanterBox.png) Ebonstalk Planter Box | After Golem is defeated (only in Corruption worlds) |
+| ![PlantBox](https://cdn.discordapp.com/attachments/701832459917983747/718934758406619136/LavashinePlanterBox.png) Lavashine Planter Box | After Lunatic Cultist is defeated |
 
 ___
 ##### Herbs
