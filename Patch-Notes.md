@@ -20,7 +20,7 @@ Patch notes for the Rin Satsuki mod.
   - [v1.1.2.2](#v1122)
   - [v1.1.2.3](#v1123)
 ___
-v1.1.2.3:
+## v1.1.2.3:
 ###### Changes
 - The Dryad sells planter boxes after bosses have been defeated.
 - Planter boxes are sold for 1 silver.
