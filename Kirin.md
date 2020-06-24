@@ -27,7 +27,7 @@ When 5 seconds have elapsed since the Kirin last took damage and her Healing Spa
 ___
 
 ##### Dialog
-She currently has 41 dialog options:
+She currently has 42 dialogue options:
 
 **Anytime:**
 * "What's your favorite color? My favorite colors are white and red. And maybe yellow too."
@@ -45,6 +45,7 @@ She currently has 41 dialog options:
 **No Solar Eclipse happening:**
 * "It's really hot right now."
 * "I don't remember the sun being THIS hot!"
+* "You should get air conditioning."
 
 **No Solar Eclipse or Invasion:**
 * "... It's peaceful here."
@@ -124,12 +125,14 @@ ___
 | ![item](https://cdn.discordapp.com/attachments/701832459917983747/712113106121130036/Moonglow.png) Moonglow | 20 ![sil](https://cdn.discordapp.com/attachments/701832459917983747/712078182341148753/Silver_Coin.png) | Always available. |
 | ![item](https://cdn.discordapp.com/attachments/701832459917983747/712113439689932830/Fireblossom.png) Fireblossom | 25 ![sivl](https://cdn.discordapp.com/attachments/701832459917983747/712078182341148753/Silver_Coin.png) | Always available. |
 | ![item](https://cdn.discordapp.com/attachments/701832459917983747/712113853059563560/Deathweed.png) Deathweed | 25 ![sile](https://cdn.discordapp.com/attachments/701832459917983747/712078182341148753/Silver_Coin.png) | Always available. |
-| ![item](https://cdn.discordapp.com/attachments/701832459917983747/718890138532577380/Bloodlily.png) Bloodlily | 30/60 ![sile](https://cdn.discordapp.com/attachments/701832459917983747/712078182341148753/Silver_Coin.png) | After donating a Bloodlily/After donating an Ebonstalk and defeating Plantera. |
-| ![item](https://cdn.discordapp.com/attachments/701832459917983747/718890140021424218/Ebonstalk.png) Ebonstalk | 30/60 ![sile](https://cdn.discordapp.com/attachments/701832459917983747/712078182341148753/Silver_Coin.png) | After donating an Ebonstalk/After donating a Bloodlily and defeating Plantera. |
+| ![item](https://gamepedia.cursecdn.com/terraria_gamepedia/5/5f/Herb_Bag.png?version=f57aa6cd8a488758295c960a4bae78e5) Herb Bag | 50 ![sile](https://cdn.discordapp.com/attachments/701832459917983747/712078182341148753/Silver_Coin.png) | After two Mechanical Bosses have been defeated. |
+| ![item](https://cdn.discordapp.com/attachments/701832459917983747/718890138532577380/Bloodlily.png) Bloodlily | 30/60 ![sile](https://cdn.discordapp.com/attachments/701832459917983747/712078182341148753/Silver_Coin.png) | After donating a Bloodlily/After donating an Ebonstalk and defeating Golem. |
+| ![item](https://cdn.discordapp.com/attachments/701832459917983747/718890140021424218/Ebonstalk.png) Ebonstalk | 30/60 ![sile](https://cdn.discordapp.com/attachments/701832459917983747/712078182341148753/Silver_Coin.png) | After donating an Ebonstalk/After donating a Bloodlily and defeating Golem. |
 | ![item](https://cdn.discordapp.com/attachments/701832459917983747/718890142441537596/Fairymint.png) Fairymint | 35 ![sile](https://cdn.discordapp.com/attachments/701832459917983747/712078182341148753/Silver_Coin.png) | After donating a Fairymint. |
 | ![item](https://cdn.discordapp.com/attachments/701832459917983747/718890137366429746/Skynip.png) Skynip | 35 ![sile](https://cdn.discordapp.com/attachments/701832459917983747/712078182341148753/Silver_Coin.png) | After donating a Skynip. |
-| ![item](https://cdn.discordapp.com/attachments/701832459917983747/718890135457890384/Lavashine.png) Lavashine | 40 ![sile](https://cdn.discordapp.com/attachments/701832459917983747/712078182341148753/Silver_Coin.png) | After donating a Lavashine. |
 | ![item](https://cdn.discordapp.com/attachments/701832459917983747/718890144035242064/Glowthistle.png) Glowthistle | 40 ![sile](https://cdn.discordapp.com/attachments/701832459917983747/712078182341148753/Silver_Coin.png) | After donating a Glowthistle. |
+| ![item](https://cdn.discordapp.com/attachments/701832459917983747/718890135457890384/Lavashine.png) Lavashine | 40 ![sile](https://cdn.discordapp.com/attachments/701832459917983747/712078182341148753/Silver_Coin.png) | After donating a Lavashine. |
+| ![item](https://cdn.discordapp.com/attachments/701832459917983747/725463894201598032/SuperHerbBag.png) Super Herb Bag | 75 ![sile](https://cdn.discordapp.com/attachments/701832459917983747/712078182341148753/Silver_Coin.png) | After all [hardmode plants](Plants) have been donated. |
 | ![item](https://cdn.discordapp.com/attachments/701832459917983747/712113851499544676/Mushroom.png) Mushroom | 5 ![si6l](https://cdn.discordapp.com/attachments/701832459917983747/712078182341148753/Silver_Coin.png) | Always available. |
 | ![item](https://cdn.discordapp.com/attachments/701832459917983747/712114300117844098/Glowing_Mushroom.png) Glowing Mushroom | 10 ![catl](https://cdn.discordapp.com/attachments/701832459917983747/712078182341148753/Silver_Coin.png) | Always available. |
 | ![item](https://cdn.discordapp.com/attachments/701832459917983747/712114666360274944/Vile_Mushroom.png) Vile Mushroom | 10 ![ssdl](https://cdn.discordapp.com/attachments/701832459917983747/712078182341148753/Silver_Coin.png) | Crimson world. |
