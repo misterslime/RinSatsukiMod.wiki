@@ -19,7 +19,33 @@ Patch notes for the Rin Satsuki mod.
   - [v1.1.2.1](#v1121)
   - [v1.1.2.2](#v1122)
   - [v1.1.2.3](#v1123)
+- [v1.1.3](#v113)
 ___
+## v1.1.3:
+###### Additions
+- Added the Super Herb Bag!
+  - Opened by right-clicking it.
+  - It contains 2-5 different hardmode herbs and seeds in stacks of 2-8.
+  - Sold by the Kirin once all herbs have been discovered.
+- 11 new accessory modifiers.
+  - Increases either mana regen, endurance, or life regen.
+  - A counterpart to Arcane that adds +20 max life.
+- 1 new Kirin dialogue option.
+
+###### Changes
+- The Kirin sells herb bags if 2 mech bosses are defeated.
+- Completely reworked everything internally.
+  - The mod _should_ load and unload slightly faster.
+- Glowing is now considered a Debuff.
+- Changed the Kirin's teleport message.
+  - It's red now.
+- Next page only appears if there are more than two pages.
+- Removed the ability to toggle the Kirin's flower walking.
+
+###### Bugs
+- Weeds didn't generate on planter boxes if the Kirin was dead/teleported away.
+- The Kirin no longer lights critters on fire.
+
 ## v1.1.2.3:
 ###### Changes
 - The Dryad sells planter boxes after bosses have been defeated.
