@@ -18,6 +18,7 @@ ___
   - [Debuffs](Debuffs)
   - [Enemies](Enemies)
   - [Misc items](Misc-items)
+  - [Modifiers](Modifiers)
   - [Plants](Plants)
   - [Potions](Potions)
   - [Vanity sets](Vanity-sets)
