@@ -20,7 +20,18 @@ Patch notes for the Rin Satsuki mod.
   - [v1.1.2.2](#v1122)
   - [v1.1.2.3](#v1123)
 - [v1.1.3](#v113)
+  - [v1.1.3.1](#v1131)
 ___
+## v1.1.3.1:
+###### Additions
+- Added the ability to change the weight of a chat message.
+- 1 new Kirin dialogue option.
+
+###### Changes
+- Tweaked the highlight colors of Pure Sight.
+- Rewrote the code that adds chat messages using Mod.Call().
+- Vanilla planter boxes merge with modded planter boxes.
+
 ## v1.1.3:
 ###### Additions
 - Added the Super Herb Bag!
