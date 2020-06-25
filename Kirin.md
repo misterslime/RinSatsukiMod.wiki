@@ -27,7 +27,7 @@ When 5 seconds have elapsed since the Kirin last took damage and her Healing Spa
 ___
 
 ##### Dialog
-She currently has 42 dialogue options:
+She currently has 43 dialogue options:
 
 **Anytime:**
 * "What's your favorite color? My favorite colors are white and red. And maybe yellow too."
@@ -36,6 +36,7 @@ She currently has 42 dialogue options:
 * "Are we on an island?"
 * "You remind me of someone I know..."
 * "Do you know where I can find a fishing rod?"
+* "Have you met my twin sister, Lin?"
 * "How did I get here?"
 
 **When it is day time:**
