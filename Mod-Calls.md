@@ -5,7 +5,7 @@ ___
 | --- | --- | --- |
 | KirinStatus | (bool) Whether the specified value is true or false. | (string) The event you want to have queried. |
 | DiscoveredPlant | (bool) Whether the plant specified is being sold by the Kirin. | (string) The plant to check for. |
-| AddKirinChatMessage | Adds a chat line to the Kirin. | (string) The chat line to add.<br>(int) Where it will appear:<br> 0 = normal chat message<br> 1 = player clicks heal<br> 2 = player gives a plant<br>(bool) What conditions the line appears in. |
+| AddKirinChatMessage | Adds a chat line to the Kirin. | (string) The chat line to add.<br>(int) Where it will appear:<br> 0 = normal chat message<br> 1 = player clicks heal<br> 2 = player gives a plant<br>(bool) What conditions the line appears in.<br>(double) The weight of the chat message (OPTIONAL) |
 | GetKirinHealCost | (int) The price that the Kirin would heal you for. | (Player) The player to check. |
 ___
 ##### Aliases
@@ -65,6 +65,12 @@ namespace Example.NPCs
                 // Add a line that appears when the player clicks Give
                 // Setting the 4th argument to true will make it conditionless
                 rinSatsukiMod.Call("AddKirinChatMessage", "UwU wats dis?", 2, true);
+
+                // Add a line that appears twice as often
+                rinSatsukiMod.Call("AddKirinChatMessage", "Why don't cats fly.", 2, true, 2.0);
+
+                // Add a line that appears half as often
+                rinSatsukiMod.Call("AddKirinChatMessage", "Why is my cat floating?", 2, true, 0.5);
             }
         }
     }
