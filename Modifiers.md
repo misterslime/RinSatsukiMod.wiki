@@ -80,7 +80,7 @@ ___
     <td class="tg-baqh">Life</td>
     <td class="tg-baqh">Vital</td>
     <td class="tg-baqh">+20</td>
-    <td class="tg-baqh">+2</td>
+    <td class="tg-baqh">+1</td>
     <td class="tg-baqh">+32.25%</td>
   </tr>
 </tbody>
