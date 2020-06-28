@@ -76,4 +76,4 @@ namespace Example.NPCs
     }
 }
 ```
-[Download example.](https://cdn.discordapp.com/attachments/701832459917983747/721153540625530900/Example.tmod)
+[Download example.](https://cdn.discordapp.com/attachments/701832459917983747/726924042434773073/Example.tmod)
