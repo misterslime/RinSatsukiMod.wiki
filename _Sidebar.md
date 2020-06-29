@@ -7,9 +7,9 @@ ___
 
 ___
 - [**Home**](Home)
+- [Forum Post](https://forums.terraria.org/index.php?threads/rin-satsuki-mod.91066/)
 - [Patch Notes](Patch-Notes)
 - [Mod Calls](Mod-Calls)
-- [Forum Post](https://forums.terraria.org/index.php?threads/rin-satsuki-mod.91066/)
 ###### Town NPCs
   - [Kirin](Kirin)
 ###### Features
