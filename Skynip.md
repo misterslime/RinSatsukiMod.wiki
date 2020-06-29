@@ -8,7 +8,7 @@
 | [Rarity](https://terraria.gamepedia.com/Rarity) | ![White](https://gamepedia.cursecdn.com/terraria_gamepedia/8/85/Rarity_color_0_big.png?version=678a6c974b0f5558d304233bd02bc719) |
 | [Sell Price](https://terraria.gamepedia.com/Value) | 20 ![Copper](https://cdn.discordapp.com/attachments/701832459917983747/712101900723421255/Copper_Coin.png) |
 
-Skynip is a type of Herb that grows naturally in the sky islands and can be collected with virtually any Weapon or Tool. Skynip can also grow on Skynip Planter Boxes using Skynip Seeds. If cut 1-3 Skynip Seeds will drop.
+Skynip is a type of Herb that grows naturally in the sky islands and can be collected with virtually any Weapon or Tool. Skynip can also grow on Skynip Planter Boxes using Skynip Seeds. If cut 1-3 Skynip Seeds will drop. Skynip always blooms during moonrise. (between 7:30 PM and 9:30 PM)
 
 ___
 ##### Crafting
