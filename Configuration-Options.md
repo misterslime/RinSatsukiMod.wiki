@@ -11,13 +11,14 @@ ___
 ###### NPC Config Options
 | Name | Description |
 | --- | --- |
-| Kirin hurt sound | The sounds the Kirin makes when hurt. Normal NPC hurt noises by default. |
-| Kirin leaves flower trail | The Kirin leaves a trail of flowers. On by default. |
-| Kirin permadeath | The Kirin can permanently die. Off by default. |
+| Kirin hurt sound | The sounds the Kirin makes when hurt.<br>Normal NPC hurt noises by default. |
+| Kirin leaves flower trail | The Kirin leaves a trail of flowers<br>Enabled by default. |
+| Kirin permadeath | The Kirin can permanently die<br>Disabled by default. |
 
 ###### Item Config Options
 | Name | Description |
 | --- | --- |
-| Vanity set sold by Clothier | Makes the vanity set be sold by the Clothier instead of the Kirin. On by default. |
-| Disable Rin Satsuki vanity set effect | Disables Rin Satsuki's vanity set effect. Off by default. |
+| Vanity set sold by Clothier | Makes the vanity set be sold by the Clothier instead of the Kirin.<br>Enabled by default. |
+| Disable Rin Satsuki vanity set effect | Disables Rin Satsuki's vanity set effect.<br>Disabled by default. |
+| Craftable planter boxes | For when there is no room in the Dryad's shop.<br>Disabled by default.<br>Reload required. |
 ___
