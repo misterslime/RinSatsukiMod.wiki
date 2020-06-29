@@ -8,7 +8,7 @@
 | [Rarity](https://terraria.gamepedia.com/Rarity) | ![White](https://gamepedia.cursecdn.com/terraria_gamepedia/8/85/Rarity_color_0_big.png?version=678a6c974b0f5558d304233bd02bc719) |
 | [Sell Price](https://terraria.gamepedia.com/Value) | 20 ![Copper](https://cdn.discordapp.com/attachments/701832459917983747/712101900723421255/Copper_Coin.png) |
 
-Lavashine is a type of Herb that grows naturally in the underworld and can be collected with virtually any Weapon or Tool. Lavashine can also grow on Lavashine Planter Boxes using Lavashine Seeds. If cut 1-3 Lavashine Seeds will drop.
+Lavashine is a type of Herb that grows naturally in the underworld and can be collected with virtually any Weapon or Tool. Lavashine can also grow on Lavashine Planter Boxes using Lavashine Seeds. If cut 1-3 Lavashine Seeds will drop. Lavashine blooms during sunrise. (between 4:30 AM and 7:30 AM)
 
 ___
 ##### Crafting
