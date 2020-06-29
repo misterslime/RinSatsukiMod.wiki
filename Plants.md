@@ -1,5 +1,7 @@
 There are currently 6 different types of herbs and 3 types of mushroom added. In addition to their natural soil, herbs can also be grown in Planter Boxes. They can be found in their natural biomes or can be bought from the Kirin if you have donated one of these herbs to her. The planter boxes can be bought from the Dryad for 1 ![silva](https://cdn.discordapp.com/attachments/701832459917983747/712078182341148753/Silver_Coin.png) once the Kirin arrives and their condition has been met.
 
+Planter boxes are crafted at a workbench using 2 dirt, 2 wood, and 1 seed item of the type you wish to craft.
+
 | Planter Box | Availability |
 | --- | --- |
 | ![PlantBox](https://cdn.discordapp.com/attachments/701832459917983747/718934752794509422/BloodlilyPlanterBox.png) Bloodlily Planter Box | After one Mechanical Boss is defeated (only in Crimson worlds) |
