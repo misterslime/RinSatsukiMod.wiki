@@ -8,7 +8,7 @@
 | [Rarity](https://terraria.gamepedia.com/Rarity) | ![White](https://gamepedia.cursecdn.com/terraria_gamepedia/8/85/Rarity_color_0_big.png?version=678a6c974b0f5558d304233bd02bc719) |
 | [Sell Price](https://terraria.gamepedia.com/Value) | 20 ![Copper](https://cdn.discordapp.com/attachments/701832459917983747/712101900723421255/Copper_Coin.png) |
 
-Bloodlily is a type of Herb that grows naturally on crimson tiles and can be collected with virtually any Weapon or Tool. Bloodlily can also be placed on Bloodlily Planter Boxes using Bloodlily Seeds. If cut 1-3 Bloodlily Seeds will drop.
+Bloodlily is a type of Herb that grows naturally on crimson tiles and can be collected with virtually any Weapon or Tool. Bloodlily can also be placed on Bloodlily Planter Boxes using Bloodlily Seeds. If cut 1-3 Bloodlily Seeds will drop. Bloodlily will only bloom during a full moon or a blood moon.
 
 It's based on [this](https://forums.terraria.org/index.php?threads/crimson-variant-of-deathweed.84620/) suggestion by |.Terrarian.|.
 
