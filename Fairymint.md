@@ -8,7 +8,7 @@
 | [Rarity](https://terraria.gamepedia.com/Rarity) | ![White](https://gamepedia.cursecdn.com/terraria_gamepedia/8/85/Rarity_color_0_big.png?version=678a6c974b0f5558d304233bd02bc719) |
 | [Sell Price](https://terraria.gamepedia.com/Value) | 20 ![Copper](https://cdn.discordapp.com/attachments/701832459917983747/712101900723421255/Copper_Coin.png) |
 
-Fairymint is a type of Herb that grows naturally on hallowed tiles and can be collected with virtually any Weapon or Tool. Fairymint can also grow on Fairymint Planter Boxes using Fairymint Seeds. If cut 1-3 Fairymint Seeds will drop.
+Fairymint is a type of Herb that grows naturally on hallowed tiles and can be collected with virtually any Weapon or Tool. Fairymint can also grow on Fairymint Planter Boxes using Fairymint Seeds. If cut 1-3 Fairymint Seeds will drop. Fairymint only blooms during a solar eclipse or a new moon.
 
 ___
 ##### Crafting
