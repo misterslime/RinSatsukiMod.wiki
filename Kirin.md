@@ -36,7 +36,7 @@ She currently has 43 dialogue options:
 * "Are we on an island?"
 * "You remind me of someone I know..."
 * "Do you know where I can find a fishing rod?"
-* "Have you met my twin sister, Lin?"
+* "Why do some people spell my given name as 'Lin' and not how it's actually spelt?"
 * "How did I get here?"
 
 **When it is day time:**
