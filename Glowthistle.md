@@ -8,7 +8,7 @@
 | [Rarity](https://terraria.gamepedia.com/Rarity) | ![White](https://gamepedia.cursecdn.com/terraria_gamepedia/8/85/Rarity_color_0_big.png?version=678a6c974b0f5558d304233bd02bc719) |
 | [Sell Price](https://terraria.gamepedia.com/Value) | 20 ![Copper](https://cdn.discordapp.com/attachments/701832459917983747/712101900723421255/Copper_Coin.png) |
 
-Glowthistle is a type of Herb that grows naturally on mushroom grass and can be collected with virtually any Weapon or Tool. Glowthistle can also grow on Glowthistle Planter Boxes using Glowthistle Seeds. If cut 1-3 Glowthistle Seeds will drop.
+Glowthistle is a type of Herb that grows naturally on mushroom grass and can be collected with virtually any Weapon or Tool. Glowthistle can also grow on Glowthistle Planter Boxes using Glowthistle Seeds. If cut 1-3 Glowthistle Seeds will drop. Glowthistle always blooms but doesn't stay bloomed.
 
 ___
 ##### Crafting
