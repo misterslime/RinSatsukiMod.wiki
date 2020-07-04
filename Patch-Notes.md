@@ -22,7 +22,18 @@ Patch notes for the Rin Satsuki mod.
 - [v1.1.3](#v113)
   - [v1.1.3.1](#v1131)
 - [v1.1.4](#v114)
+  - [v1.1.4.1](#v1141)
 ___
+## v1.1.4.1:
+###### Changes
+- Mature herbs drop their items but don't drop seeds.
+- Slightly lowered the chance that flowers will appear on planter boxes.
+- Planter boxes no longer get highlighted by spelunker potions.
+- Herbs get highlighted by spelunker potions.
+
+###### Bugs
+- Fairymint planter box did not place properly next to itself.
+
 ## v1.1.4:
 ###### Additions
 - Added a recipe for planter boxes.
