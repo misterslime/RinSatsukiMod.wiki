@@ -23,7 +23,12 @@ Patch notes for the Rin Satsuki mod.
   - [v1.1.3.1](#v1131)
 - [v1.1.4](#v114)
   - [v1.1.4.1](#v1141)
+  - [v1.1.4.2](#v1142)
 ___
+## v1.1.4.2:
+###### Changes:
+- Tweaked the Kirin's census condition.
+
 ## v1.1.4.1:
 ###### Changes
 - Mature herbs drop their items but don't drop seeds.
