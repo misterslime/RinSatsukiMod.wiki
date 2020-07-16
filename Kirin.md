@@ -11,7 +11,6 @@
 
 The Kirin is a hardmode [Town NPC](https://terraria.gamepedia.com/NPCs) that will spawn once the following criteria have been met:
 * There is an empty house.
-* It is day time.
 * A [Mechanical Boss](https://terraria.gamepedia.com/Mechanical_bosses) is defeated.
 
 The Kirin will heal the player's health and cure them of any active debuffs (there are exceptions, she cannot remove Potion Sickness, Water Candle, and Creative Shock, nor does she charge extra for them), for a price. She charges Copper equal to 65% of the health restored, plus an additional 6 ![silver](https://cdn.discordapp.com/attachments/701832459917983747/712078182341148753/Silver_Coin.png) 50 ![copper](https://cdn.discordapp.com/attachments/701832459917983747/712101900723421255/Copper_Coin.png) for every active debuff on the player. She sells herbs, mushrooms, healing potions, and her vanity set if the option is enabled. Her only possible name is "Rin Satsuki".
