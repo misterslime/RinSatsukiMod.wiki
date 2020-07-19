@@ -1,6 +1,6 @@
 > Is it a mushroom?
 
-| ![Plant](https://cdn.discordapp.com/attachments/701832459917983747/719659796281950308/Glowthistle.png) |
+| ![Plant](https://cdn.discordapp.com/attachments/701832459917983747/734220398543241246/Glowthistle.png) |
 | --- |
 
 | Name | Value |
