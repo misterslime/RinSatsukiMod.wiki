@@ -4,7 +4,7 @@ ___
 
 | Message | Trigger | Effect |
 | --- | --- | --- |
-| "The Kirin's aura enriches your world." | The [Kirin](Kirin) arrives. | Hardmode [plants](Plants) will start spawning. |
+| "The Kirin's aura has enriched your world." | The [Kirin](Kirin) arrives. | Hardmode [plants](Plants) will start spawning. |
 | "The Kirin's aura stopped enriching your world..." | The Kirin dies on Permadeath mode. | Hardmode plants will stop spawning. |
 | "Rin Satsuki the Kirin has teleported away!" | The Kirin dies while Permadeath mode is off. | Hardmode plants spawn half as often. |
 | "\<Player name\> was dissolved by Imperfect Slime."<br>"\<Player name\> joined Imperfect Slime on its journey."<br>"\<Player name\> dreams inside Imperfect Slime." | Killed by an Imperfect Slime. | N/A |
