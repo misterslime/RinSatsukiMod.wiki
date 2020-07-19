@@ -69,14 +69,14 @@ ___
     <td class="tg-0pky">
       <img src="https://cdn.discordapp.com/attachments/701832459917983747/712115078635454484/Bottled_Water.png"> Bottled Water<br>
       <img src="https://cdn.discordapp.com/attachments/701832459917983747/718890138532577380/Bloodlily.png"> Bloodlily<br>
-      <img src="https://cdn.discordapp.com/attachments/701832459917983747/718890142441537596/Fairymint.png"> Fairymint
+      <img src="https://cdn.discordapp.com/attachments/701832459917983747/734220194427174944/Fairymint.png"> Fairymint
     </td>
   </tr>
   <tr>
     <td class="tg-0pky">
       <img src="https://cdn.discordapp.com/attachments/701832459917983747/712115078635454484/Bottled_Water.png"> Bottled Water<br>
       <img src="https://cdn.discordapp.com/attachments/701832459917983747/718890140021424218/Ebonstalk.png"> Ebonstalk<br>
-      <img src="https://cdn.discordapp.com/attachments/701832459917983747/718890142441537596/Fairymint.png"> Fairymint
+      <img src="https://cdn.discordapp.com/attachments/701832459917983747/734220194427174944/Fairymint.png"> Fairymint
     </td>
   </tr>
   <tr>
@@ -89,10 +89,10 @@ ___
       <img src="https://gamepedia.cursecdn.com/terraria_gamepedia/9/9f/Life_Fruit.png?version=b42156a2d515e3cbf5a4f55153c0a197"> Life Fruit<br>
       <img src="https://cdn.discordapp.com/attachments/701832459917983747/718890138532577380/Bloodlily.png"> Bloodlily<br>
       <img src="https://cdn.discordapp.com/attachments/701832459917983747/718890140021424218/Ebonstalk.png"> Ebonstalk<br>
-      <img src="https://cdn.discordapp.com/attachments/701832459917983747/718890142441537596/Fairymint.png"> Fairymint<br>
-      <img src="https://cdn.discordapp.com/attachments/701832459917983747/718890137366429746/Skynip.png"> Skynip<br>
+      <img src="https://cdn.discordapp.com/attachments/701832459917983747/734220194427174944/Fairymint.png"> Fairymint<br>
+      <img src="https://cdn.discordapp.com/attachments/701832459917983747/734220198734856192/Skynip.png"> Skynip<br>
       <img src="https://cdn.discordapp.com/attachments/701832459917983747/718890144035242064/Glowthistle.png"> Glowthistle<br>
-      <img src="https://cdn.discordapp.com/attachments/701832459917983747/718890135457890384/Lavashine.png"> Lavashine
+      <img src="https://cdn.discordapp.com/attachments/701832459917983747/734220196688035870/Lavashine.png"> Lavashine
     </td>
   </tr>
 </tbody>
