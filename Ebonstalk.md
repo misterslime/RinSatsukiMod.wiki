@@ -34,19 +34,26 @@ ___
       <img src="https://cdn.discordapp.com/attachments/701832459917983747/718890140021424218/Ebonstalk.png"> Ebonstalk<br>
       <img src="https://cdn.discordapp.com/attachments/701832459917983747/718890176771915817/BurningMushroom.png"> Burning Mushroom
     </td>
-    <td class="tg-0pky" rowspan="4">
+    <td class="tg-0pky" rowspan="5">
       <img src="https://cdn.discordapp.com/attachments/701832459917983747/718954547393069076/Bottle_crafting_station.png"> Placed Bottle<br>or<br>
       <img src="https://cdn.discordapp.com/attachments/701832459917983747/718954549104214036/Alchemy_Table.png"> Alchemy Table
     </td>
   </tr>
+
   <tr>
-    <td class="tg-0pky">
+    <td class="tg-0pky" rowspan="2">
       <img src="https://cdn.discordapp.com/attachments/701832459917983747/718941469108338748/PureSightPotion.png">
       <a href="https://github.com/misterslime/RinSatsukiMod/wiki/Pure-Sight-Potion"> Pure Sight Potion</a>
     </td>
     <td class="tg-0pky">
       <img src="https://cdn.discordapp.com/attachments/701832459917983747/712115078635454484/Bottled_Water.png"> Bottled Water<br>
-      <img src="https://cdn.discordapp.com/attachments/701832459917983747/718890138532577380/Bloodlily.png"> Bloodlily or 
+      <img src="https://cdn.discordapp.com/attachments/701832459917983747/718890138532577380/Bloodlily.png"> Bloodlily<br>
+      <img src="https://cdn.discordapp.com/attachments/701832459917983747/734220194427174944/Fairymint.png"> Fairymint
+    </td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">
+      <img src="https://cdn.discordapp.com/attachments/701832459917983747/712115078635454484/Bottled_Water.png"> Bottled Water<br> 
       <img src="https://cdn.discordapp.com/attachments/701832459917983747/718890140021424218/Ebonstalk.png"> Ebonstalk<br>
       <img src="https://cdn.discordapp.com/attachments/701832459917983747/734220194427174944/Fairymint.png"> Fairymint
     </td>
