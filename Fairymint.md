@@ -1,6 +1,6 @@
 > Fairy catnip!
 
-| ![Plant](https://cdn.discordapp.com/attachments/701832459917983747/719659795417923654/Fairymint.png) |
+| ![Plant](https://cdn.discordapp.com/attachments/701832459917983747/734220397280624660/Fairymint.png) |
 | --- |
 
 | Name | Value |
