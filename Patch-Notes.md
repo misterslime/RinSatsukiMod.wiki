@@ -25,7 +25,12 @@ Patch notes for the Rin Satsuki mod.
   - [v1.1.4.1](#v1141)
   - [v1.1.4.2](#v1142)
   - [v1.1.4.3](#v1143)
+  - [v1.1.4.4](#v1144)
 ___
+## v1.1.4.4:
+###### Bugs
+- Saving Potion didn't have a description.
+
 ## v1.1.4.3:
 ###### Changes
 - Pure Sight now only requires either Bloodlily or Ebonstalk.
