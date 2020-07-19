@@ -1,6 +1,6 @@
 > A flower that hungers for blood
 
-| ![Plant](https://cdn.discordapp.com/attachments/701832459917983747/719659800467603526/Bloodlily.png) |
+| ![Plant](https://cdn.discordapp.com/attachments/701832459917983747/734220394558652436/Bloodlily.png) |
 | --- |
 
 | Name | Value |
