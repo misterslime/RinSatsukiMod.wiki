@@ -25,7 +25,7 @@ ___
 | --- | --- |
 | ![gp](https://cdn.discordapp.com/attachments/701832459917983747/718941545000075334/GlowingPotion.png) [Glowing Potion](Glowing-Potion) | ![cat](https://cdn.discordapp.com/attachments/701832459917983747/718942453582790746/Glowing.png) Glowing |
 
-##### Other Potions
+##### Instant Potions
 | Potion | Effect |
 | --- | --- |
 | ![pure](https://cdn.discordapp.com/attachments/701832459917983747/718941437864968293/PurifyingPotion.png) [Purifying Potion](Purifying-Potion) | Clears all debuffs. |
