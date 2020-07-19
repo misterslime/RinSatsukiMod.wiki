@@ -1,6 +1,6 @@
 > It's made of lava?
 
-| ![Plant](https://cdn.discordapp.com/attachments/701832459917983747/719659797380857887/Lavashine.png) |
+| ![Plant](https://cdn.discordapp.com/attachments/701832459917983747/734220399260205106/Lavashine.png) |
 | --- |
 
 | Name | Value |
