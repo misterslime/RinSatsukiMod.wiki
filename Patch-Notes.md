@@ -30,7 +30,7 @@ ___
 ###### Changes
 - Pure Sight now only requires either Bloodlily or Ebonstalk.
 - Increased Pure Sight's duration to 15 minutes.
-- Changed the Kirin's teleport message.
+- Changed the Kirin's arrival message.
 - Slightly decreased the sizes of the herb sprites.
 
 ###### Bugs
