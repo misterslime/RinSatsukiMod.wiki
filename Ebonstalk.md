@@ -46,9 +46,9 @@ ___
     </td>
     <td class="tg-0pky">
       <img src="https://cdn.discordapp.com/attachments/701832459917983747/712115078635454484/Bottled_Water.png"> Bottled Water<br>
-      <img src="https://cdn.discordapp.com/attachments/701832459917983747/718890138532577380/Bloodlily.png"> Bloodlily<br>
+      <img src="https://cdn.discordapp.com/attachments/701832459917983747/718890138532577380/Bloodlily.png"> Bloodlily or 
       <img src="https://cdn.discordapp.com/attachments/701832459917983747/718890140021424218/Ebonstalk.png"> Ebonstalk<br>
-      <img src="https://cdn.discordapp.com/attachments/701832459917983747/718890142441537596/Fairymint.png"> Fairymint
+      <img src="https://cdn.discordapp.com/attachments/701832459917983747/734220194427174944/Fairymint.png"> Fairymint
     </td>
   </tr>
   <tr>
