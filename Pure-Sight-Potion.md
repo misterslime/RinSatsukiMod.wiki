@@ -14,10 +14,6 @@ ___
 ##### Crafting
 
 ###### Recipe
-| Result | Ingredients | Crafting station |
-| --- | --- | --- |
-| ![potion](https://cdn.discordapp.com/attachments/701832459917983747/718941469108338748/PureSightPotion.png) Pure Sight Potion | ![item](https://cdn.discordapp.com/attachments/701832459917983747/712115078635454484/Bottled_Water.png) Bottled Water<br>![item](https://cdn.discordapp.com/attachments/701832459917983747/718890138532577380/Bloodlily.png) Bloodlily<br>![item](https://cdn.discordapp.com/attachments/701832459917983747/718890140021424218/Ebonstalk.png) Ebonstalk<br>![item](https://cdn.discordapp.com/attachments/701832459917983747/718890142441537596/Fairymint.png) Fairymint | ![work](https://cdn.discordapp.com/attachments/701832459917983747/718954547393069076/Bottle_crafting_station.png) Placed Bottle<br>or<br>![cat](https://cdn.discordapp.com/attachments/701832459917983747/718954549104214036/Alchemy_Table.png) Alchemy Table |
-
 <table class="tg">
 <thead>
   <tr>
