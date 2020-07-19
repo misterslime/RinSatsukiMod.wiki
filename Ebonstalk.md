@@ -1,6 +1,6 @@
 > It hates you
 
-| ![Plant](https://cdn.discordapp.com/attachments/701832459917983747/719659802497908806/Ebonstalk.png) |
+| ![Plant](https://cdn.discordapp.com/attachments/701832459917983747/734220396026527835/Ebonstalk.png) |
 | --- |
 
 | Name | Value |
