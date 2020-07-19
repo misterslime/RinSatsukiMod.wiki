@@ -1,6 +1,6 @@
 > I guess it's sort of catnip?
 
-| ![Plant](https://cdn.discordapp.com/attachments/701832459917983747/719659798915711057/Skynip.png) |
+| ![Plant](https://cdn.discordapp.com/attachments/701832459917983747/734220392994177036/Skynip.png) |
 | --- |
 
 | Name | Value |
