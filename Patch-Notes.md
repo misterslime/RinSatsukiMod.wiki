@@ -24,9 +24,21 @@ Patch notes for the Rin Satsuki mod.
 - [v1.1.4](#v114)
   - [v1.1.4.1](#v1141)
   - [v1.1.4.2](#v1142)
+  - [v1.1.4.3](#v1143)
 ___
+## v1.1.4.3:
+###### Changes
+- Pure Sight now only requires either Bloodlily or Ebonstalk.
+- Increased Pure Sight's duration to 15 minutes.
+- Changed the Kirin's teleport message.
+- Slightly decreased the sizes of the herb sprites.
+
+###### Bugs
+- Fixed a crash involving internal tile structures.
+- Fixed a bug where mushrooms were invisible.
+
 ## v1.1.4.2:
-###### Changes:
+###### Changes
 - Tweaked the Kirin's census condition.
 
 ## v1.1.4.1:
