@@ -30,7 +30,7 @@ Patch notes for the Rin Satsuki mod.
 ___
 ## v1.1.4.5:
 ###### Changes
-- Resprited the Illuminatior Potion.
+- Resprited the Illuminator Potion.
 
 ## v1.1.4.4:
 ###### Bugs
