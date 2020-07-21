@@ -26,7 +26,12 @@ Patch notes for the Rin Satsuki mod.
   - [v1.1.4.2](#v1142)
   - [v1.1.4.3](#v1143)
   - [v1.1.4.4](#v1144)
+  - [v1.1.4.5](#v1145)
 ___
+## v1.1.4.5:
+###### Changes
+- Resprited the Illumination Potion.
+
 ## v1.1.4.4:
 ###### Bugs
 - Saving Potion didn't have a description.
