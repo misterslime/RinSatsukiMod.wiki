@@ -27,7 +27,12 @@ Patch notes for the Rin Satsuki mod.
   - [v1.1.4.3](#v1143)
   - [v1.1.4.4](#v1144)
   - [v1.1.4.5](#v1145)
+  - [v1.1.4.6](#v1146)
 ___
+## v1.1.4.6:
+###### Bugs
+- Gold leaves summoned by the Kirin were transparent.
+
 ## v1.1.4.5:
 ###### Changes
 - Resprited the Illuminator Potion.
