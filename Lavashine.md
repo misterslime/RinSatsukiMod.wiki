@@ -25,7 +25,7 @@ ___
 <tbody>
   <tr>
     <td class="tg-0pky">
-      <img src="https://cdn.discordapp.com/attachments/701832459917983747/718941353245016124/IlluminatorPotion.png">
+      <img src="https://cdn.discordapp.com/attachments/701832459917983747/735541546585292880/IlluminatorPotion.png">
       <a href="https://github.com/misterslime/RinSatsukiMod/wiki/Illuminator-Potion"> Illuminator Potion</a>
     </td>
     <td class="tg-0pky">
