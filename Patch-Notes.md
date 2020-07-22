@@ -31,7 +31,7 @@ Patch notes for the Rin Satsuki mod.
 ___
 ## v1.1.4.6:
 ###### Bugs
-- Gold leaves summoned by the Kirin were transparent.
+- Gold leaves summoned by the Kirin were too transparent.
 
 ## v1.1.4.5:
 ###### Changes
