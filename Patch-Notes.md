@@ -28,7 +28,16 @@ Patch notes for the Rin Satsuki mod.
   - [v1.1.4.4](#v1144)
   - [v1.1.4.5](#v1145)
   - [v1.1.4.6](#v1146)
+  - [v1.1.4.6](#v1146)
+  - [v1.1.4.7](#v1147)
 ___
+## v1.1.4.7:
+###### Changes
+- Pure Sight now highlights Hallow tiles.
+
+###### Bugs
+- Potions didn't get consumed using the Quick Buff hotkey.
+
 ## v1.1.4.6:
 ###### Bugs
 - Gold leaves summoned by the Kirin were too transparent.
