@@ -30,7 +30,17 @@ Patch notes for the Rin Satsuki mod.
   - [v1.1.4.6](#v1146)
   - [v1.1.4.6](#v1146)
   - [v1.1.4.7](#v1147)
+  - [v1.1.4.8](#v1148)
 ___
+### v1.1.4.8:
+###### Changes
+- Lowered the amount of sparkles that appear around the Kirin's gold leaf rings.
+- Reworked chat messages again.
+- Changed Decay's duration from 10/20 seconds to 5/10 seconds.
+- Decay doesn't block out the entire screen anymore.
+- Changed the animations of the Eye-Color Potion and the Return Potion.
+- Increased the range of the Imperfect Slime.
+
 ## v1.1.4.7:
 ###### Changes
 - Pure Sight now highlights Hallow tiles.
