@@ -34,6 +34,7 @@ Patch notes for the Rin Satsuki mod.
 ___
 ### v1.1.4.9:
 ###### Changes
+- Moved the equip texture of Rin's ribbon 1 pixel down.
 - Kirin's Blessing no longer shows duration time.
 
 ### v1.1.4.8:
