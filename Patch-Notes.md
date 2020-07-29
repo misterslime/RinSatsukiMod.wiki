@@ -31,7 +31,12 @@ Patch notes for the Rin Satsuki mod.
   - [v1.1.4.7](#v1147)
   - [v1.1.4.8](#v1148)
   - [v1.1.4.9](#v1149)
+  - [v1.1.4.10](#v11410)
 ___
+### v1.1.4.10:
+###### Bugs
+- Fixed potion descriptions.
+
 ### v1.1.4.9:
 ###### Changes
 - Moved the equip texture of Rin's ribbon 1 pixel down.
