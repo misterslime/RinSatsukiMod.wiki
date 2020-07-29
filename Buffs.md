@@ -16,7 +16,7 @@ ___
 | ![buff](https://cdn.discordapp.com/attachments/701832459917983747/718947440836739143/LifeSteal.png) | [Life Steal](Life-Steal) | Attacks have a chance to restore health |
 | ![buff](https://cdn.discordapp.com/attachments/701832459917983747/718947458461335662/ManaSaving.png) | [Mana Saving](Mana-Saving) | Mana cost is reduced by 50% |
 | ![buff](https://cdn.discordapp.com/attachments/701832459917983747/718947476023017502/Midnight.png) | [Midnight](Midnight) | Increases all stats during night |
-| ![buff](https://cdn.discordapp.com/attachments/701832459917983747/718947495446839346/PureSight.png) | [Pure Sight](Pure-Sight) | Highlights the Corruption and Crimson |
+| ![buff](https://cdn.discordapp.com/attachments/701832459917983747/718947495446839346/PureSight.png) | [Pure Sight](Pure-Sight) | Highlights the Corruption, Crimson, and Hallow |
 | ![buff](https://cdn.discordapp.com/attachments/701832459917983747/718947514186727534/Sunfury.png) | [Sunfury](Sunfury) | Increases all stats during daytime |
 
 ##### Flask Buffs
