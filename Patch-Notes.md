@@ -33,16 +33,16 @@ Patch notes for the Rin Satsuki mod.
   - [v1.1.4.9](#v1149)
   - [v1.1.4.10](#v11410)
 ___
-### v1.1.4.10:
+## v1.1.4.10:
 ###### Bugs
 - Fixed potion descriptions.
 
-### v1.1.4.9:
+## v1.1.4.9:
 ###### Changes
 - Moved the equip texture of Rin's ribbon 1 pixel down.
 - Kirin's Blessing no longer shows duration time.
 
-### v1.1.4.8:
+## v1.1.4.8:
 ###### Changes
 - Lowered the amount of sparkles that appear around the Kirin's gold leaf rings.
 - Reworked chat messages again.
