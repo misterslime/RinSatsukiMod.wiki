@@ -8,7 +8,7 @@
 | [Rarity](https://terraria.gamepedia.com/Rarity) | ![Pink](https://cdn.discordapp.com/attachments/701832459917983747/712078179182968842/Rarity_color_5_big.png) |
 | [Sell Price](https://terraria.gamepedia.com/Value) | 2 ![Silver](https://cdn.discordapp.com/attachments/701832459917983747/712078182341148753/Silver_Coin.png) |
 
-The Life Steal Potion is a buff potion that grants the [Life Steal](Life-Steal) buff when consumed, which makes attacks have a chance to restore health. This lasts for 6 minutes, but can be canceled at any time by right-clicking the icon.
+The Life Steal Potion is a buff potion that grants the [Life Steal](Life-Steal) buff when consumed, which makes attacks have a chance to restore health. This lasts for 4 minutes, but can be canceled at any time by right-clicking the icon.
 
 ___
 ##### Crafting
