@@ -30,7 +30,12 @@ Patch notes for the Rin Satsuki mod.
   - [v1.1.4.6](#v1146)
   - [v1.1.4.7](#v1147)
   - [v1.1.4.8](#v1148)
+  - [v1.1.4.9](#v1149)
 ___
+### v1.1.4.9:
+###### Changes
+- Kirin's Blessing no longer shows duration time.
+
 ### v1.1.4.8:
 ###### Changes
 - Lowered the amount of sparkles that appear around the Kirin's gold leaf rings.
