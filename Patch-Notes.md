@@ -1,8 +1,18 @@
 The Patch Notes for the latest version along with the history of previous versions.
 
-### Patch Notes for v1.1.4.10
-###### Bugs
-- Fixed potion descriptions.
+### Patch Notes for v1.1.5
+###### Changes
+- Resprited Equality's buff icon so that its half buff and half debuff.
+- Life Steal has been replaced with Mana Steal.
+  - Requires a Mana Crystal to craft.
+- Mana Saving only reduces mana cost by 20%.
+- Decreased the amount of light Hallow plants give off.
+- The Kirin now has 500 health and 25 defense.
+- Changed when the healing potions are available from the Kirin:
+  - Healing Potion is available when 2 mech bosses are defeated.
+  - Greater Healing Potion is available when all mech bosses are defeated.
+- Changed the map colors of the Burning Mushroom, Glowthistle, Lavashine, and Stone Mushroom.
+- Removed Imperfect Slime death messages.
 
 ___
 
@@ -10,7 +20,8 @@ ___
 
 | Version | Release Date |
 | --- | --- |
-| [v1.1.4.10](v1.1.4.10) LATEST | July 29, 2020 |
+| [v1.1.5](v1.1.5) LATEST | August 3, 2020 |
+| [v1.1.4.10](v1.1.4.10) | July 29, 2020 |
 | [v1.1.4.9](v1.1.4.9) | July 29, 2020 |
 | [v1.1.4.8](v1.1.4.8) | July 27, 2020 |
 | [v1.1.4.7](v1.1.4.7) | July 27, 2020 |
