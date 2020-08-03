@@ -43,8 +43,8 @@ ___
   </tr>
   <tr>
     <td class="tg-0pky">
-      <img src="https://cdn.discordapp.com/attachments/701832459917983747/718941360635248711/LifeStealPotion.png">
-      <a href="https://github.com/misterslime/RinSatsukiMod/wiki/Life-Steal-Potion"> Life Steal Potion</a>
+      <img src="https://cdn.discordapp.com/attachments/701832459917983747/739983445001896057/ManaStealPotion.png">
+      <a href="https://github.com/misterslime/RinSatsukiMod/wiki/Mana-Steal-Potion"> Mana Steal Potion</a>
     </td>
     <td class="tg-0pky">
       <img src="https://cdn.discordapp.com/attachments/701832459917983747/712115078635454484/Bottled_Water.png"> Bottled Water<br>
