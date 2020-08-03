@@ -1,0 +1,1 @@
+![a](http://javid.ddns.net/tModLoader/widget/widgetimage/RinSatsukiMod.png)
