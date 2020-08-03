@@ -1,4 +1,4 @@
-> Mana cost is reduced by 50%
+> Mana cost is reduced by 20%
 
 | ![potion](https://cdn.discordapp.com/attachments/701832459917983747/718941348115513364/SavingPotion.png) |
 | --- |
@@ -8,7 +8,7 @@
 | [Rarity](https://terraria.gamepedia.com/Rarity) | ![Pink](https://cdn.discordapp.com/attachments/701832459917983747/712078179182968842/Rarity_color_5_big.png) |
 | [Sell Price](https://terraria.gamepedia.com/Value) | 2 ![Silver](https://cdn.discordapp.com/attachments/701832459917983747/712078182341148753/Silver_Coin.png) |
 
-The Saving Potion is a buff potion that grants the [Mana Saving](Mana-Saving) buff when consumed, which halves all mana costs. This lasts for 3 minutes, but can be canceled at any time by right-clicking the icon.
+The Saving Potion is a buff potion that grants the [Mana Saving](Mana-Saving) buff when consumed, which reduces all mana costs by 20%. This lasts for 3 minutes, but can be canceled at any time by right-clicking the icon.
 
 ___
 ##### Crafting
