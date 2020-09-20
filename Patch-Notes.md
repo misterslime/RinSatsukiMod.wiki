@@ -1,11 +1,4 @@
-The Patch Notes for the latest version along with the history of previous versions.
-
-### Patch Notes for v1.1.5.1
-###### Changes
-- The tooltip for Kirin's Blessing is amber now.
-
-###### Bugs
-- Removed a thing that existed when I was making 1.1.5.
+This page contains all version updates and patches to the Rin Satsuki Mod.
 
 ___
 
